@@ -29,7 +29,6 @@
    ```
 
 3. **Compare.** For each preset, compare the completions with the temperature-0 completions of the same model in `results-mac/` (from MAC-TEST.md). They should match, except where the preset's prompt differs from the test prompt (e.g. no stop sequence, 40 tokens).
-   - The *verbatim* preset should show few or no yellow marks (`marks`) in its first 40 tokens.
 
 4. **By hand, with the user.** Ask the user to do this, and record what they say:
    - In a terminal: `cd` to the repository and `python3 -m http.server 8000`.
@@ -38,9 +37,7 @@
      - Hold R now and then to see "language model: loading N%" and "ready".
    - Then go to <http://localhost:8000/#/few-shot> and press a few presets and **complete**. Check that:
      - text streams in blue;
-     - **stop** works;
-     - the *verbatim* preset highlights only real differences from the book;
-     - typing in the box turns the highlighting off.
+     - **stop** works.
    - Open <http://localhost:8000/demo5-few-shot/1-complete.html> on its own: it loads the model itself, and **complete** pressed during loading shows "loading the model… N%".
    - Stop the server afterwards.
 

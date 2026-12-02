@@ -1,6 +1,7 @@
 // Test the talk itself: open the deck at the first slide, time how long the language model takes to
 // load in the background (LLMHost.status), step through some slides meanwhile, then go to the
 // few-shot slide and run every preset at temperature 0 through the page's own buttons.
+// (The verbatim preset was removed; the "marks" count below is kept for any preset that checks text.)
 //
 //   node deck-test.mjs [MAX_TOKENS]      (default 40 tokens per completion)
 //
@@ -81,14 +82,15 @@ try {
   // stop in the middle, then leave the slide in the middle of a completion
   if (ok) report.stop = await frame.evaluate(async () => {
     document.getElementById("maxtok").value = ""; document.getElementById("maxtok").dispatchEvent(new Event("change"));
-    [...document.querySelectorAll("#side .btn")].find((b) => b.textContent === "verbatim").click();
+    [...document.querySelectorAll("#side .btn")].find((b) => b.textContent === "few-shot").click();
     const p = window.demo.complete();
     await new Promise((r) => setTimeout(r, 4000));
     window.demo.complete();   // a second press is "stop"
     await p;
-    const n = document.querySelector(".completion").textContent.length;
+    const len = () => [...document.querySelectorAll(".completion")].map((s) => s.textContent).join("").length;
+    const n = len();
     await new Promise((r) => setTimeout(r, 1500));
-    return { charsAtStop: n, charsLater: document.querySelector(".completion").textContent.length, button: [...document.querySelectorAll(".btn.primary")].pop().textContent };
+    return { charsAtStop: n, charsLater: len(), error: document.getElementById("err").textContent, button: [...document.querySelectorAll(".btn.primary")].pop().textContent };
   });
   if (ok) {
   await frame.evaluate(() => { window.demo.complete(); });   // starts a long completion...

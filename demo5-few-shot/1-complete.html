@@ -56,7 +56,7 @@ const cite = Stage.cite([["T. B. Brown et al., <i>Language Models are Few-Shot L
 const sideTop = 20 + cite.offsetHeight + 30;   // a little space below the citation
 Stage.place(side, { x: 1300, y: sideTop, w: 280, h: 720 - sideTop });
 const err = Stage.el("div", { id: "err" });
-Stage.place(err, { x: 1300, y: 590, w: 280, h: 90 });
+Stage.place(err, { x: 1300, y: 540, w: 280, h: 150 });
 // temperature and max tokens sit out here (not in settings) so they can be changed quickly,
 // e.g. temperature 0 for repeatable answers; max tokens blank means no limit
 Stage.label("temperature", { x: 1300, y: 710, w: 150, h: 30 }, { fontSize: "22px" });
@@ -112,6 +112,9 @@ async function getLLM() {
 }
 if (!cfg.endpoint) getLLM().then((h) => { h.preload(); });
 let generating = null;   // the engine, while it's generating for this page
+// where to look for a model if the browser can't run one (no WebGPU, e.g. Chrome on Linux by default)
+const LOCAL_SERVER = "http://localhost:8080";
+let noBrowserModel = "";
 // leaving the slide (which unloads this page) stops the model, which goes on running in the deck
 window.addEventListener("pagehide", () => { if (generating) generating.interruptGenerate(); });
 
@@ -310,14 +313,31 @@ async function complete() {
     else span.textContent = span._text;
     text.scrollTop = text.scrollHeight;
   };
-  if (!cfg.endpoint) {
-    try { await completeInBrowser(prompt, append); }
-    catch (e) {
+  let endpoint = cfg.endpoint;
+  if (!endpoint) {
+    let host = null;
+    try {
+      host = await getLLM();
+      await completeInBrowser(prompt, append);
+      finish(span);
+      return;
+    } catch (e) {
       const msg = e && e.message ? e.message : String(e);
-      err.textContent = /ContextWindowSizeExceeded|context window/i.test(msg + (e && e.name))
-        ? "the text is too long for the model's memory (4096 tokens)" : "the model can't run here: " + msg;
-    } finally { finish(span); }
-    return;
+      if (/ContextWindowSizeExceeded|context window/i.test(msg + (e && e.name))) {
+        err.textContent = "the text is too long for the model's memory (4096 tokens)";
+        finish(span);
+        return;
+      }
+      // the model can't run in this browser (e.g. no WebGPU): try a local server instead
+      if (!host || host.status.startsWith("error")) {
+        endpoint = LOCAL_SERVER;
+        noBrowserModel = msg;
+      } else {
+        err.textContent = "the model stopped: " + msg;
+        finish(span);
+        return;
+      }
+    }
   }
   // the temperature field and the max-tokens setting are all there is: with no max tokens,
   // the model keeps going until "stop" is pressed
@@ -334,7 +354,7 @@ async function complete() {
   const headers = { "Content-Type": "application/json" };
   if (cfg.key) headers.Authorization = "Bearer " + cfg.key;
   try {
-    const res = await fetch(cfg.endpoint.replace(/\/$/, "") + "/v1/completions", { method: "POST", headers, body: JSON.stringify(body), signal: abort.signal });
+    const res = await fetch(endpoint.replace(/\/$/, "") + "/v1/completions", { method: "POST", headers, body: JSON.stringify(body), signal: abort.signal });
     if (!res.ok) throw new Error(res.status + " " + (await res.text()).slice(0, 120));
     const reader = res.body.getReader(), dec = new TextDecoder();
     let buf = "";
@@ -354,7 +374,10 @@ async function complete() {
       }
     }
   } catch (e) {
-    if (e.name !== "AbortError") err.textContent = "can't reach the model (" + e.message + ")";
+    if (e.name !== "AbortError") {
+      err.textContent = endpoint === cfg.endpoint ? "can't reach the model (" + e.message + ")"
+        : "the model can't run here (" + noBrowserModel + "), and there's no ./serve-llm.sh at localhost:8080";
+    }
   } finally {
     finish(span);
   }

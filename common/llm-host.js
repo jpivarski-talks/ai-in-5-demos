@@ -62,7 +62,7 @@ async function load() {
     const adapter = await navigator.gpu.requestAdapter();
     // on Linux, Chrome has WebGPU off unless it's turned on in chrome://flags (and Vulkan with it)
     if (!adapter) throw new Error(/Linux/.test(navigator.userAgent) && !/Android/.test(navigator.userAgent)
-      ? "WebGPU is off; turn on chrome://flags/#enable-unsafe-webgpu and #enable-vulkan"
+      ? "WebGPU is off: chrome://flags, unsafe-webgpu and vulkan"
       : "WebGPU found no usable GPU");
     const record = adapter.features.has("shader-f16") ? MODELS.f16 : MODELS.f32;
     setStatus("loading 0%");
