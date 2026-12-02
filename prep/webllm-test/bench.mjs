@@ -6,8 +6,9 @@
 // Environment:
 //   CHROME        path to Chrome (default: the usual place on macOS, or /usr/bin/google-chrome)
 //   HEADLESS=0    open a visible window (use this if the headless browser has no WebGPU adapter)
-//   CHROME_FLAGS  extra flags, space-separated (Linux: "--enable-unsafe-webgpu --enable-features=Vulkan"; not
-//                 --use-angle=vulkan, which breaks WebGL and then WebGPU, as in the deck with its TF.js demos)
+//   CHROME_FLAGS  extra flags, space-separated (Linux: "--enable-unsafe-webgpu --enable-features=Vulkan --use-angle=vulkan";
+//                 without --use-angle=vulkan, the GPU device is lost at the first completion. With it, WebGL
+//                 fails, and with it WebGPU, so the whole deck, with its TF.js demos, can't use WebGPU on Linux.)
 //   PROMPTS       prompt file (default prompts.json; prompts-leak.json for the chatbot-habit probe)
 //   RESULTS       output directory (default results)
 //   LOCAL_DIR     serve the model from this local folder instead of its URL (for testing before upload)

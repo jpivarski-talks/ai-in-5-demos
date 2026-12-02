@@ -46,7 +46,9 @@ def main():
         for f in sorted(glob.glob(os.path.join(d, "*.json"))):
             r = json.load(open(f))
             if all(x["id"] in TESTS for x in r["results"]):
-                data[os.path.basename(f)[:-5]] = r
+                # name each column by its folder too, so that results-mac/X and results-linux/X don't collide
+                name = os.path.basename(f)[:-5]
+                data[f"{os.path.basename(os.path.normpath(d))}/{name}" if len(dirs) > 1 else name] = r
     names = list(data)
     print("| test | " + " | ".join(names) + " |")
     print("|---|" + "---|" * len(names))
@@ -67,8 +69,11 @@ def main():
     for n in names:
         dec = [x["usage"]["extra"]["decode_tokens_per_s"] for r in data[n]["results"] for x in r["runs"][1:]
                if (x.get("usage") or {}).get("extra", {}).get("decode_tokens_per_s") and x["usage"]["completion_tokens"] >= 8]
+        dec = dec or [x["usage"]["extra"]["decode_tokens_per_s"] for r in data[n]["results"] for x in r["runs"]
+                      if (x.get("usage") or {}).get("extra", {}).get("decode_tokens_per_s")]   # K = 0: temperature 0 only
         dec.sort()
-        print(f"\n{n}: median output speed {dec[len(dec) // 2]:.1f} tokens/s; load {data[n]['loadSeconds']:.1f} s "
+        speed = f"{dec[len(dec) // 2]:.1f}" if dec else "?"
+        print(f"\n{n}: median output speed {speed} tokens/s; load {data[n]['loadSeconds']:.1f} s "
               f"({'from cache' if data[n].get('cachedBefore') else 'download'}); GPU {data[n].get('gpu')}")
         if verbose:
             for r in data[n]["results"]:
