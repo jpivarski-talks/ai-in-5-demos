@@ -3,3 +3,8 @@ training/runs/
 training/.venv/
 __pycache__/
 training/data/
+prep/webllm-test/node_modules/
+prep/webllm-test/chrome-profile/
+prep/webllm-test/results/
+prep/webllm-test/package-lock.json
+prep/webllm-test/chrome-profile-deck/

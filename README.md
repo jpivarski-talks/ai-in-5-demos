@@ -75,3 +75,9 @@ REFERENCES AND DATA SOURCES
 * J. Gropen, S. Pinker, M. Hollander, R. Goldberg, R. Wilson, "The learnability and acquisition of the dative alternation in English," Language 65 (1989).
 * B. Levin, "English Verb Classes and Alternations" (1993); VerbNet classes touch-20, hit-18.1, cut-21.1, break-45.1.
 * T. B. Brown et al., "Language Models are Few-Shot Learners" (2020).
+
+## Credits for the few-shot demo
+
+The few-shot demo runs Llama-3.2-3B base in the browser with [WebLLM](https://github.com/mlc-ai/web-llm) (Apache 2.0), from [jpivarski/Llama-3.2-3B-base-q4f16_1-MLC](https://huggingface.co/jpivarski/Llama-3.2-3B-base-q4f16_1-MLC) (or [its 32-bit version](https://huggingface.co/jpivarski/Llama-3.2-3B-base-q4f32_1-MLC) on GPUs without 16-bit WebGPU).
+
+**Built with Llama.** Llama 3.2 is licensed under the Llama 3.2 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.

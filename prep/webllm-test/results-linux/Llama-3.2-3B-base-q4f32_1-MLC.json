@@ -1,0 +1,3027 @@
+{
+ "model": "Llama-3.2-3B-base-q4f32_1-MLC",
+ "url": "http://127.0.0.1:8789/local/Llama-3.2-3B-base-q4f32_1-MLC",
+ "cachedBefore": false,
+ "loadSeconds": 7.1947999999988825,
+ "results": [
+  {
+   "id": "few-shot (alice-queen)",
+   "runs": [
+    {
+     "T": 0,
+     "text": " Off with his head!",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 100,
+      "total_tokens": 105,
+      "extra": {
+       "e2e_latency_s": 2.527,
+       "prefill_tokens_per_s": 43.05334309210491,
+       "decode_tokens_per_s": 19.841269841306506,
+       "time_to_first_token_s": 2.322699999999255,
+       "time_per_output_token_s": 0.050399999999906867
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Off with her head.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 100,
+      "total_tokens": 105,
+      "extra": {
+       "e2e_latency_s": 0.83,
+       "prefill_tokens_per_s": 139.33398355837298,
+       "decode_tokens_per_s": 36.06853020848448,
+       "time_to_first_token_s": 0.7177000000011176,
+       "time_per_output_token_s": 0.027724999999161812
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Off with his head!",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 100,
+      "total_tokens": 105,
+      "extra": {
+       "e2e_latency_s": 0.833,
+       "prefill_tokens_per_s": 138.7732445185286,
+       "decode_tokens_per_s": 35.81020590892284,
+       "time_to_first_token_s": 0.7205999999996274,
+       "time_per_output_token_s": 0.027924999999813734
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Off with his head!",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 100,
+      "total_tokens": 105,
+      "extra": {
+       "e2e_latency_s": 0.831,
+       "prefill_tokens_per_s": 138.9854065323141,
+       "decode_tokens_per_s": 36.16636528102024,
+       "time_to_first_token_s": 0.7195,
+       "time_per_output_token_s": 0.027649999999441205
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Off with their heads!",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 100,
+      "total_tokens": 105,
+      "extra": {
+       "e2e_latency_s": 0.831,
+       "prefill_tokens_per_s": 138.94678338210855,
+       "decode_tokens_per_s": 36.429872494581076,
+       "time_to_first_token_s": 0.7196999999992549,
+       "time_per_output_token_s": 0.027450000000651925
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Off with his head!",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 100,
+      "total_tokens": 105,
+      "extra": {
+       "e2e_latency_s": 0.831,
+       "prefill_tokens_per_s": 138.94678338210855,
+       "decode_tokens_per_s": 35.97122302242628,
+       "time_to_first_token_s": 0.7196999999992549,
+       "time_per_output_token_s": 0.027799999999348075
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Off with her head!",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 100,
+      "total_tokens": 105,
+      "extra": {
+       "e2e_latency_s": 0.83,
+       "prefill_tokens_per_s": 138.9660922731975,
+       "decode_tokens_per_s": 36.563071297864525,
+       "time_to_first_token_s": 0.7196000000014902,
+       "time_per_output_token_s": 0.027350000000093133
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Off with his head!",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 100,
+      "total_tokens": 105,
+      "extra": {
+       "e2e_latency_s": 0.832,
+       "prefill_tokens_per_s": 138.71549452066628,
+       "decode_tokens_per_s": 36.10108303224822,
+       "time_to_first_token_s": 0.7209000000003726,
+       "time_per_output_token_s": 0.027700000000186263
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Off with his head!",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 100,
+      "total_tokens": 105,
+      "extra": {
+       "e2e_latency_s": 0.829,
+       "prefill_tokens_per_s": 139.10140492411765,
+       "decode_tokens_per_s": 36.63003663028655,
+       "time_to_first_token_s": 0.7189000000003726,
+       "time_per_output_token_s": 0.027299999999813737
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "cloze (queen)",
+   "runs": [
+    {
+     "T": 0,
+     "text": " \"Off with his head!\" But in the real world, the head is often the most important part of the body.",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 24,
+      "prompt_tokens": 15,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 0.82,
+       "prefill_tokens_per_s": 77.39938080465599,
+       "decode_tokens_per_s": 36.929993577569135,
+       "time_to_first_token_s": 0.19380000000074507,
+       "time_per_output_token_s": 0.027078260869435645
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " \"Off with his head!\" This is a reference to the King James Bible, which says: \"And the Lord God",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 24,
+      "prompt_tokens": 15,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 0.818,
+       "prefill_tokens_per_s": 76.88364940997148,
+       "decode_tokens_per_s": 37.138704989683006,
+       "time_to_first_token_s": 0.1951000000014901,
+       "time_per_output_token_s": 0.02692608695639216
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " \"Off with his head!\" But the real torment of the Queen of Hearts is that she can't stop her head from",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 24,
+      "prompt_tokens": 15,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 0.819,
+       "prefill_tokens_per_s": 77.2399588049108,
+       "decode_tokens_per_s": 36.97749196108259,
+       "time_to_first_token_s": 0.1942000000011176,
+       "time_per_output_token_s": 0.02704347826111252
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " \"Off with his head!\" This is the classic line that will still make you laugh. This is our Alice in Wonderland",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 24,
+      "prompt_tokens": 15,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 0.852,
+       "prefill_tokens_per_s": 77.04160246488905,
+       "decode_tokens_per_s": 35.15207091554223,
+       "time_to_first_token_s": 0.1947000000011176,
+       "time_per_output_token_s": 0.028447826086907938
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " \"Off with his head!\" But in 2018, the world is finally catching up to the idea that the heads",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 24,
+      "prompt_tokens": 15,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 0.801,
+       "prefill_tokens_per_s": 77.7604976670349,
+       "decode_tokens_per_s": 37.96005941572184,
+       "time_to_first_token_s": 0.19290000000037252,
+       "time_per_output_token_s": 0.02634347826088576
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " \"Off with his head!\" The central character, Alice, is often caught in the middle of the Queen's dangerous games",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 24,
+      "prompt_tokens": 15,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 0.805,
+       "prefill_tokens_per_s": 77.4793388431243,
+       "decode_tokens_per_s": 37.74204135235731,
+       "time_to_first_token_s": 0.19359999999962746,
+       "time_per_output_token_s": 0.026495652173767262
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " \"Off with their heads!\" But in the game of chess, the Queen is not only a player; she is also",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 24,
+      "prompt_tokens": 15,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 0.806,
+       "prefill_tokens_per_s": 77.67995857083862,
+       "decode_tokens_per_s": 37.680209698880276,
+       "time_to_first_token_s": 0.19309999999962746,
+       "time_per_output_token_s": 0.02653913043455585
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " \"Off with her head!\" The Red Queen is a parody of the Queen of Hearts. She is a parody of the",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 24,
+      "prompt_tokens": 15,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 0.811,
+       "prefill_tokens_per_s": 77.27975270493967,
+       "decode_tokens_per_s": 37.45928338739488,
+       "time_to_first_token_s": 0.19409999999962746,
+       "time_per_output_token_s": 0.026695652174075005
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " \"Off with his head!\" But in the real world, she might just as well have said, \"Off with his",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 24,
+      "prompt_tokens": 15,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 0.83,
+       "prefill_tokens_per_s": 76.8836494107055,
+       "decode_tokens_per_s": 36.35788808117134,
+       "time_to_first_token_s": 0.19509999999962746,
+       "time_per_output_token_s": 0.027504347825908788
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "verbatim (alice)",
+   "runs": [
+    {
+     "T": 0,
+     "text": " of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, and she could not understand either of them.\n\"Here,\" she said, \"if you're tired of sitting down, you can sit here, and I will sit there on the bank, and you can hold a conversation with me, like people do.\"\nAlice was not a bit sorry to hear this, as she felt quite sure she could have managed it; so she got upon the bank, and they both sat down.\n\"I suppose so,\" said Alice.\n\"Of course to be _on_ the other side of your face makes no difference,\" said Alice.\n\"Of course one doesn't _want_ to go _on_ the other side of one's face; so of course you wouldn't _want_ to go _through_ the other side of your face,\" said Alice.\n\"Of course you know what you want,\"",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 200,
+      "prompt_tokens": 18,
+      "total_tokens": 218,
+      "extra": {
+       "e2e_latency_s": 5.673,
+       "prefill_tokens_per_s": 92.16589861715993,
+       "decode_tokens_per_s": 36.62262137007675,
+       "time_to_first_token_s": 0.19530000000074504,
+       "time_per_output_token_s": 0.027305527638091746
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " of having nothing to keep her from sitting down. At last she lost her temper, and said, \"I wonder if I shouldn't like to be a coal-mine again -- or a copper-mine -- or -- something.\" \"I wonder if I shouldn't like to be a coal-mine again -- or a copper-mine -- or -- something.\"\nAlice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to keep her from sitting down. At last she lost her temper, and said, \"I wonder if I shouldn't like to be a coal-mine again -- or a copper-mine -- or -- something.\"\nAlice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to keep her from sitting down. At last she lost her temper, and said, \"I wonder if I shouldn't like to be a coal-mine again -- or a copper-mine -- or -- something.\"\nAlice was",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 200,
+      "prompt_tokens": 18,
+      "total_tokens": 218,
+      "extra": {
+       "e2e_latency_s": 5.679,
+       "prefill_tokens_per_s": 92.07161125319693,
+       "decode_tokens_per_s": 36.53454258385258,
+       "time_to_first_token_s": 0.1955,
+       "time_per_output_token_s": 0.02737135678392144
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " of having nothing to keep her from sitting down on the bank, six whole days! When she had got tired of sitting down on the bank, she thought two things: first, that she wished the whistle would blow, and second, that if the whistle would not blow, it ought to--and she said so. Her sister, Alice, replied, \"If the whistle would only blow!\" and the consequence was that it began to blow. Alice kept on saying to herself, \"Oh, oh, oh, I wish the whistle would blow!\" and then she began to cry. \"I wish the\nwhistle would blow!\" she said, and cried the whole day. \"I wish the\nwhistle would blow!\" she said, and cried the whole day through. There was first a sound of the blast, high overhead, nothing else, but she heard it perfectly. \"The whistle is blowing!\" she said. \"That is wrong!\" said Alice. \"Wrong, of course,\"",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 200,
+      "prompt_tokens": 18,
+      "total_tokens": 218,
+      "extra": {
+       "e2e_latency_s": 5.669,
+       "prefill_tokens_per_s": 92.16589861715993,
+       "decode_tokens_per_s": 36.609820262269466,
+       "time_to_first_token_s": 0.19530000000074504,
+       "time_per_output_token_s": 0.027315075376936837
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " of having nothing to keep her from sitting down. At last she lost her temper, and said, 'I wonder if I shouldn't like to go and see what's happening now, that's all.' 'You're a silly little thing,' said Alice, 'there's no sense in that.' 'That's just what I mentioned, you silly little thing,' exclaimed Alice. 'I haven't the least idea what you mean by 'coming here,' said Alice. 'I don't know what you mean by 'coming here,' said the Cat. 'I don't see how I can go on much longer without something being done,' said the Knave. Alice was beginning to think that the greatest danger would be in going down stairs. There was no doubt about it, either the Cat or the Lion were bad company for her. 'I suppose so,' said Alice. 'You might just as well suppose the sun,' said the Mouse, 'suppose the house,' said the cat.",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 200,
+      "prompt_tokens": 18,
+      "total_tokens": 218,
+      "extra": {
+       "e2e_latency_s": 5.677,
+       "prefill_tokens_per_s": 92.3550538736049,
+       "decode_tokens_per_s": 36.56206364383293,
+       "time_to_first_token_s": 0.19490000000037253,
+       "time_per_output_token_s": 0.027350753768754354
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " of having nothing to keep her from sitting down. At last she lost her temper, and said, \"I wonder if I shouldn't have a little sleep and a good supper, too, and then-- oh! I'm tired!\" And she lay down and immediately began to snore. Alice woke up in a great fright. She had such a headache that she couldn't bear to move. \"I'll lie still and see if I can't find out what's happened to me,\" she said to herself. She didn't like to move, because every time she did she had such a pain in her head that it made her quite wild. She thought she'd sit still a little while longer. \"I wonder if I've fallen asleep and dreamt that I was a child again?\" she thought. \"And if I have, I can't think of anything more uncomfortable than a child. Everybody knows what children are! If I were to grow up again, I wonder if I should really",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 200,
+      "prompt_tokens": 18,
+      "total_tokens": 218,
+      "extra": {
+       "e2e_latency_s": 5.679,
+       "prefill_tokens_per_s": 92.73570324592761,
+       "decode_tokens_per_s": 36.533871856080076,
+       "time_to_first_token_s": 0.19409999999962746,
+       "time_per_output_token_s": 0.027371859296473035
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, \"and what is the sense of a book,\" thought Alice, \"without pictures or conversations?\"\nShe was getting rather worse than she was before; so, when a message was put in at the door, she unlocked the door and ran to the message-woman, who said, \"There is a large crow waiting for you outside.\"\nAlice looked up, and there was the crow; so she went down stairs again.\n\"What is it?\" said Alice.\n\"It's the Duchess!\" the message-woman said with a sigh. \"She came upon us as we were just going by to-day.\"\nAlice thought for a moment. \"But I haven't got my shoes on!\"\n\"You'll see her soon enough,\" said the message-woman. \"She's close by this building.\"\nAlice looked all round the court, but they were all of",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 200,
+      "prompt_tokens": 18,
+      "total_tokens": 218,
+      "extra": {
+       "e2e_latency_s": 5.652,
+       "prefill_tokens_per_s": 92.21311475357041,
+       "decode_tokens_per_s": 36.72874254809039,
+       "time_to_first_token_s": 0.1952000000011176,
+       "time_per_output_token_s": 0.02722663316585534
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, and made her do too much work to interest her at all. She was tired of seeing nothing but black upon black: it had been beautiful at first, she admitted, when she had nothing to do that day but to sit in the sun and watch the children playing in the street; but now that she had no more playmates, what pleasure was there be in the sun? She thought she would have a talk with the March Hare. Stop and think what she had to say: she had nothing to say. Alice was getting very impatient about it now.\n‘I’m getting tired of sitting like this,’ she said, ‘can’t we talk now? Please may I have a turn at talking to him?’\nAlice was getting very impatient about it now. ‘I’m getting tired of sitting like this,’ she said, ‘",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 200,
+      "prompt_tokens": 18,
+      "total_tokens": 218,
+      "extra": {
+       "e2e_latency_s": 5.655,
+       "prefill_tokens_per_s": 92.44992295875132,
+       "decode_tokens_per_s": 36.71180312144082,
+       "time_to_first_token_s": 0.19469999999925494,
+       "time_per_output_token_s": 0.027239195979888255
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, and what is the use of a book, thought Alice, without pictures or conversations.\nIt was a very dull topic and got Alice no nearer to her real object. So, to change the subject, Alice went on, “How old would you like me to be?”\nAlice said, “I’m sure I shan’t. It isn’t done, you know. To be on the same level with somebody that you’re sure is stupid larger than life size is bad enough, but you can’t expect your intellectual inferior to be old enough to offend you. The way she looked at me, you know, was perfectly outrageous. For a moment it had occurred to Alice to draw her own picture of what the cat looked like, but she knew it would be of no use. It isn’t done, you know. To look on",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 200,
+      "prompt_tokens": 18,
+      "total_tokens": 218,
+      "extra": {
+       "e2e_latency_s": 5.668,
+       "prefill_tokens_per_s": 92.49743062710411,
+       "decode_tokens_per_s": 36.61116732596317,
+       "time_to_first_token_s": 0.19459999999962746,
+       "time_per_output_token_s": 0.02731407035172135
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, and she could not even find out the name of the book. Therefore she tried to think of something else to do.\nAlice had got so used to finding that everything she said was said in a tone that sounded surprised when she spoke the truth that she went the length of speaking her real opinion, and not merely her head. “I quite agree with you,” said Alice, “and I like going to market very much; and if it were not for the dirt... I thought it would have been nice if all the people at the ball had got so much larger, till they _covered_ the room where it was held, and _then_ all _these_ people were to have danced together. And they were _all_ to have had a dance, and the first _two_ to dance, were to be those who had",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 200,
+      "prompt_tokens": 18,
+      "total_tokens": 218,
+      "extra": {
+       "e2e_latency_s": 5.667,
+       "prefill_tokens_per_s": 92.11873080842213,
+       "decode_tokens_per_s": 36.628688177619935,
+       "time_to_first_token_s": 0.19540000000037253,
+       "time_per_output_token_s": 0.027301005025099377
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "ingredients",
+   "runs": [
+    {
+     "T": 0,
+     "text": " sushi",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 47,
+      "total_tokens": 49,
+      "extra": {
+       "e2e_latency_s": 0.393,
+       "prefill_tokens_per_s": 128.24010914051843,
+       "decode_tokens_per_s": 38.16793893238311,
+       "time_to_first_token_s": 0.3665,
+       "time_per_output_token_s": 0.02619999999925494
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " sushi",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 47,
+      "total_tokens": 49,
+      "extra": {
+       "e2e_latency_s": 0.394,
+       "prefill_tokens_per_s": 127.99564270178476,
+       "decode_tokens_per_s": 38.02281368713577,
+       "time_to_first_token_s": 0.36719999999925496,
+       "time_per_output_token_s": 0.026300000000745057
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " sushi",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 47,
+      "total_tokens": 49,
+      "extra": {
+       "e2e_latency_s": 0.394,
+       "prefill_tokens_per_s": 128.06539509536785,
+       "decode_tokens_per_s": 37.735849056603776,
+       "time_to_first_token_s": 0.367,
+       "time_per_output_token_s": 0.0265
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " sushi",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 47,
+      "total_tokens": 49,
+      "extra": {
+       "e2e_latency_s": 0.393,
+       "prefill_tokens_per_s": 128.34516657590285,
+       "decode_tokens_per_s": 38.02281368713577,
+       "time_to_first_token_s": 0.36619999999925495,
+       "time_per_output_token_s": 0.026300000000745057
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " sushi",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 47,
+      "total_tokens": 49,
+      "extra": {
+       "e2e_latency_s": 0.393,
+       "prefill_tokens_per_s": 128.17016634812316,
+       "decode_tokens_per_s": 38.022813689828666,
+       "time_to_first_token_s": 0.3667000000011176,
+       "time_per_output_token_s": 0.026299999998882412
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " sushi",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 47,
+      "total_tokens": 49,
+      "extra": {
+       "e2e_latency_s": 0.393,
+       "prefill_tokens_per_s": 128.34516657590285,
+       "decode_tokens_per_s": 37.45318352164438,
+       "time_to_first_token_s": 0.36619999999925495,
+       "time_per_output_token_s": 0.02669999999925494
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " sushi",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 47,
+      "total_tokens": 49,
+      "extra": {
+       "e2e_latency_s": 0.393,
+       "prefill_tokens_per_s": 128.4153005464481,
+       "decode_tokens_per_s": 37.59398496293252,
+       "time_to_first_token_s": 0.366,
+       "time_per_output_token_s": 0.02659999999962747
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " sushi",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 47,
+      "total_tokens": 49,
+      "extra": {
+       "e2e_latency_s": 0.394,
+       "prefill_tokens_per_s": 127.99564270178476,
+       "decode_tokens_per_s": 37.59398496293252,
+       "time_to_first_token_s": 0.36719999999925496,
+       "time_per_output_token_s": 0.02659999999962747
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " sushi",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 47,
+      "total_tokens": 49,
+      "extra": {
+       "e2e_latency_s": 0.393,
+       "prefill_tokens_per_s": 128.3101283098673,
+       "decode_tokens_per_s": 37.735849056603776,
+       "time_to_first_token_s": 0.3663000000007451,
+       "time_per_output_token_s": 0.0265
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "category",
+   "runs": [
+    {
+     "T": 0,
+     "text": " instruments",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 37,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 0.383,
+       "prefill_tokens_per_s": 103.93258426966293,
+       "decode_tokens_per_s": 37.45318351903157,
+       "time_to_first_token_s": 0.356,
+       "time_per_output_token_s": 0.026700000001117587
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " instruments",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 37,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 0.383,
+       "prefill_tokens_per_s": 104.07876230661041,
+       "decode_tokens_per_s": 36.101083031034435,
+       "time_to_first_token_s": 0.3555,
+       "time_per_output_token_s": 0.027700000001117588
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " instruments",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 37,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 0.383,
+       "prefill_tokens_per_s": 103.84507437530908,
+       "decode_tokens_per_s": 37.735849056603776,
+       "time_to_first_token_s": 0.3563000000007451,
+       "time_per_output_token_s": 0.0265
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " instruments",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 37,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 0.384,
+       "prefill_tokens_per_s": 103.96178701871669,
+       "decode_tokens_per_s": 36.630036629036944,
+       "time_to_first_token_s": 0.35590000000037253,
+       "time_per_output_token_s": 0.027300000000745058
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " instruments",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 37,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 0.382,
+       "prefill_tokens_per_s": 103.87422796203647,
+       "decode_tokens_per_s": 38.022813689828666,
+       "time_to_first_token_s": 0.35619999999925495,
+       "time_per_output_token_s": 0.026299999998882412
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " instruments",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 37,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 0.383,
+       "prefill_tokens_per_s": 103.81593714970454,
+       "decode_tokens_per_s": 38.46153846153846,
+       "time_to_first_token_s": 0.3563999999985099,
+       "time_per_output_token_s": 0.026
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " instruments",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 37,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 0.383,
+       "prefill_tokens_per_s": 103.90339792204074,
+       "decode_tokens_per_s": 38.314176243023276,
+       "time_to_first_token_s": 0.3560999999996275,
+       "time_per_output_token_s": 0.026100000001490115
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " instruments",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 37,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 0.382,
+       "prefill_tokens_per_s": 103.96178701871669,
+       "decode_tokens_per_s": 38.16793893238311,
+       "time_to_first_token_s": 0.35590000000037253,
+       "time_per_output_token_s": 0.02619999999925494
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " instruments",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 37,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 0.382,
+       "prefill_tokens_per_s": 103.99100618357566,
+       "decode_tokens_per_s": 38.022813689828666,
+       "time_to_first_token_s": 0.3557999999988824,
+       "time_per_output_token_s": 0.026299999998882412
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "emotion",
+   "runs": [
+    {
+     "T": 0,
+     "text": " happy",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 45,
+      "total_tokens": 47,
+      "extra": {
+       "e2e_latency_s": 0.395,
+       "prefill_tokens_per_s": 122.4156692057824,
+       "decode_tokens_per_s": 37.735849056603776,
+       "time_to_first_token_s": 0.36759999999962745,
+       "time_per_output_token_s": 0.0265
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " happy",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 45,
+      "total_tokens": 47,
+      "extra": {
+       "e2e_latency_s": 0.393,
+       "prefill_tokens_per_s": 122.81659388633801,
+       "decode_tokens_per_s": 37.45318351903157,
+       "time_to_first_token_s": 0.36640000000037254,
+       "time_per_output_token_s": 0.026700000001117587
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " happy",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 45,
+      "total_tokens": 47,
+      "extra": {
+       "e2e_latency_s": 0.394,
+       "prefill_tokens_per_s": 122.74959083482196,
+       "decode_tokens_per_s": 37.313432834783555,
+       "time_to_first_token_s": 0.36659999999962745,
+       "time_per_output_token_s": 0.026800000000745058
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " happy",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 45,
+      "total_tokens": 47,
+      "extra": {
+       "e2e_latency_s": 0.392,
+       "prefill_tokens_per_s": 123.1864221185552,
+       "decode_tokens_per_s": 37.45318351903157,
+       "time_to_first_token_s": 0.3653000000007451,
+       "time_per_output_token_s": 0.026700000001117587
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " happy",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 45,
+      "total_tokens": 47,
+      "extra": {
+       "e2e_latency_s": 0.393,
+       "prefill_tokens_per_s": 122.91723572806826,
+       "decode_tokens_per_s": 37.87878787825338,
+       "time_to_first_token_s": 0.36609999999962745,
+       "time_per_output_token_s": 0.026400000000372528
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " happy",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 45,
+      "total_tokens": 47,
+      "extra": {
+       "e2e_latency_s": 0.435,
+       "prefill_tokens_per_s": 111.24845488257107,
+       "decode_tokens_per_s": 32.36245954848621,
+       "time_to_first_token_s": 0.4045,
+       "time_per_output_token_s": 0.030899999998509883
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " happy",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 45,
+      "total_tokens": 47,
+      "extra": {
+       "e2e_latency_s": 0.393,
+       "prefill_tokens_per_s": 122.91723572806826,
+       "decode_tokens_per_s": 38.022813689828666,
+       "time_to_first_token_s": 0.36609999999962745,
+       "time_per_output_token_s": 0.026299999998882412
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " happy",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 45,
+      "total_tokens": 47,
+      "extra": {
+       "e2e_latency_s": 0.393,
+       "prefill_tokens_per_s": 122.85012285049767,
+       "decode_tokens_per_s": 37.03703703703704,
+       "time_to_first_token_s": 0.3662999999988824,
+       "time_per_output_token_s": 0.027
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " happy",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 45,
+      "total_tokens": 47,
+      "extra": {
+       "e2e_latency_s": 0.394,
+       "prefill_tokens_per_s": 122.54901960747016,
+       "decode_tokens_per_s": 37.59398496293252,
+       "time_to_first_token_s": 0.3672000000011176,
+       "time_per_output_token_s": 0.02659999999962747
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "chain of reasoning",
+   "runs": [
+    {
+     "T": 0,
+     "text": " Sam has 3 + 1 = 4 bicycles. Each bicycle has 2 wheels, so 4 bicycles have 4 × 2 = 8 wheels. The answer is 8.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 155,
+      "total_tokens": 195,
+      "extra": {
+       "e2e_latency_s": 1.999,
+       "prefill_tokens_per_s": 168.33188531731986,
+       "decode_tokens_per_s": 36.319612590647836,
+       "time_to_first_token_s": 0.9207999999988824,
+       "time_per_output_token_s": 0.02753333333344795
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Sam has 3 + 1 = 4 bicycles. Each bicycle has 2 wheels, so 4 bicycles have 4 × 2 = 8 wheels. The answer is 8.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 155,
+      "total_tokens": 195,
+      "extra": {
+       "e2e_latency_s": 2.002,
+       "prefill_tokens_per_s": 168.80853844492026,
+       "decode_tokens_per_s": 36.13118399115604,
+       "time_to_first_token_s": 0.918199999999255,
+       "time_per_output_token_s": 0.027676923076884873
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Sam has 3 + 1 = 4 bicycles. Each bicycle has 2 wheels, so 4 bicycles have 4 × 2 = 8 wheels. The answer is 8.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 155,
+      "total_tokens": 195,
+      "extra": {
+       "e2e_latency_s": 1.997,
+       "prefill_tokens_per_s": 168.71666485230372,
+       "decode_tokens_per_s": 36.268948200477055,
+       "time_to_first_token_s": 0.9187000000011176,
+       "time_per_output_token_s": 0.027571794871813975
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Sam has 3 + 1 = 4 bicycles. Each bicycle has 2 wheels, so 4 bicycles have 4 × 2 = 8 wheels. The answer is 8.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 155,
+      "total_tokens": 195,
+      "extra": {
+       "e2e_latency_s": 2.042,
+       "prefill_tokens_per_s": 168.56987493202828,
+       "decode_tokens_per_s": 34.87748166692991,
+       "time_to_first_token_s": 0.9195,
+       "time_per_output_token_s": 0.028671794871823524
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Sam has 3 + 1 = 4 bicycles. Each bicycle has 2 wheels, so 4 bicycles have 4 × 2 = 8 wheels. The answer is 8.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 155,
+      "total_tokens": 195,
+      "extra": {
+       "e2e_latency_s": 1.995,
+       "prefill_tokens_per_s": 168.69830213342243,
+       "decode_tokens_per_s": 36.394176931703576,
+       "time_to_first_token_s": 0.9187999999988824,
+       "time_per_output_token_s": 0.027476923076913524
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Sam has 3 + 1 = 4 bikes. Each bike has 2 wheels, so 4 bikes have 4 × 2 = 8 wheels. The answer is 8.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 155,
+      "total_tokens": 195,
+      "extra": {
+       "e2e_latency_s": 2,
+       "prefill_tokens_per_s": 168.3867463335144,
+       "decode_tokens_per_s": 36.272321428659396,
+       "time_to_first_token_s": 0.9205,
+       "time_per_output_token_s": 0.02756923076916391
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Sam has 3 + 1 = 4 bicycles. Each bicycle has 2 wheels, so 4 bicycles have 4 × 2 = 8 wheels. The answer is 8.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 155,
+      "total_tokens": 195,
+      "extra": {
+       "e2e_latency_s": 2.001,
+       "prefill_tokens_per_s": 168.42334021501088,
+       "decode_tokens_per_s": 36.19825505883708,
+       "time_to_first_token_s": 0.9203000000007451,
+       "time_per_output_token_s": 0.027625641025364016
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Sam has 3 + 1 = 4 bicycles. Each bicycle has 2 wheels, so 4 bicycles have 4 × 2 = 8 wheels. The answer is 8.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 155,
+      "total_tokens": 195,
+      "extra": {
+       "e2e_latency_s": 2.011,
+       "prefill_tokens_per_s": 168.49657571468336,
+       "decode_tokens_per_s": 35.86866550149254,
+       "time_to_first_token_s": 0.9199000000003725,
+       "time_per_output_token_s": 0.027879487179649567
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Sam has 3 + 1 = 4 bicycles. Each bicycle has 2 wheels, so 4 bicycles have 4 × 2 = 8 wheels. The answer is 8.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 155,
+      "total_tokens": 195,
+      "extra": {
+       "e2e_latency_s": 2.021,
+       "prefill_tokens_per_s": 164.4911387033682,
+       "decode_tokens_per_s": 36.31961259089983,
+       "time_to_first_token_s": 0.9422999999988824,
+       "time_per_output_token_s": 0.02753333333325692
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "letter count",
+   "runs": [
+    {
+     "T": 0,
+     "text": " 8",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 32,
+      "total_tokens": 35,
+      "extra": {
+       "e2e_latency_s": 0.262,
+       "prefill_tokens_per_s": 153.62457993223975,
+       "decode_tokens_per_s": 37.87878787825338,
+       "time_to_first_token_s": 0.20830000000074506,
+       "time_per_output_token_s": 0.026400000000372528
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " 8",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 32,
+      "total_tokens": 35,
+      "extra": {
+       "e2e_latency_s": 0.261,
+       "prefill_tokens_per_s": 153.69836695402608,
+       "decode_tokens_per_s": 38.022813688482216,
+       "time_to_first_token_s": 0.20820000000111757,
+       "time_per_output_token_s": 0.026299999999813736
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " 8",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 32,
+      "total_tokens": 35,
+      "extra": {
+       "e2e_latency_s": 0.261,
+       "prefill_tokens_per_s": 153.84615384615384,
+       "decode_tokens_per_s": 37.87878787958964,
+       "time_to_first_token_s": 0.208,
+       "time_per_output_token_s": 0.026399999999441204
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " 7",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 32,
+      "total_tokens": 35,
+      "extra": {
+       "e2e_latency_s": 0.261,
+       "prefill_tokens_per_s": 153.77222489215418,
+       "decode_tokens_per_s": 38.095238095238095,
+       "time_to_first_token_s": 0.20809999999962747,
+       "time_per_output_token_s": 0.02625
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " 7",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 32,
+      "total_tokens": 35,
+      "extra": {
+       "e2e_latency_s": 0.262,
+       "prefill_tokens_per_s": 153.6245799336135,
+       "decode_tokens_per_s": 37.45318352164438,
+       "time_to_first_token_s": 0.2082999999988824,
+       "time_per_output_token_s": 0.02669999999925494
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " 9",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 32,
+      "total_tokens": 35,
+      "extra": {
+       "e2e_latency_s": 0.261,
+       "prefill_tokens_per_s": 153.6245799336135,
+       "decode_tokens_per_s": 38.022813689828666,
+       "time_to_first_token_s": 0.2082999999988824,
+       "time_per_output_token_s": 0.026299999998882412
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " 9",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 32,
+      "total_tokens": 35,
+      "extra": {
+       "e2e_latency_s": 0.262,
+       "prefill_tokens_per_s": 154.73887814257597,
+       "decode_tokens_per_s": 36.63003663028655,
+       "time_to_first_token_s": 0.20680000000074505,
+       "time_per_output_token_s": 0.027299999999813737
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " 6",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 32,
+      "total_tokens": 35,
+      "extra": {
+       "e2e_latency_s": 0.262,
+       "prefill_tokens_per_s": 154.06836783739922,
+       "decode_tokens_per_s": 36.90036900292916,
+       "time_to_first_token_s": 0.20770000000111757,
+       "time_per_output_token_s": 0.027100000000558795
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " 6",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 32,
+      "total_tokens": 35,
+      "extra": {
+       "e2e_latency_s": 0.261,
+       "prefill_tokens_per_s": 153.99422521600223,
+       "decode_tokens_per_s": 37.87878787958964,
+       "time_to_first_token_s": 0.20780000000074506,
+       "time_per_output_token_s": 0.026399999999441204
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "capitals (old)",
+   "runs": [
+    {
+     "T": 0,
+     "text": " Lima",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 26,
+      "total_tokens": 28,
+      "extra": {
+       "e2e_latency_s": 0.228,
+       "prefill_tokens_per_s": 128.9682539684923,
+       "decode_tokens_per_s": 37.87878787825338,
+       "time_to_first_token_s": 0.20159999999962747,
+       "time_per_output_token_s": 0.026400000000372528
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Lima",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 26,
+      "total_tokens": 28,
+      "extra": {
+       "e2e_latency_s": 0.229,
+       "prefill_tokens_per_s": 128.6491835715403,
+       "decode_tokens_per_s": 37.735849056603776,
+       "time_to_first_token_s": 0.20210000000149012,
+       "time_per_output_token_s": 0.0265
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Lima",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 26,
+      "total_tokens": 28,
+      "extra": {
+       "e2e_latency_s": 0.23,
+       "prefill_tokens_per_s": 128.39506172839506,
+       "decode_tokens_per_s": 37.03703703703704,
+       "time_to_first_token_s": 0.2025,
+       "time_per_output_token_s": 0.027
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Lima",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 26,
+      "total_tokens": 28,
+      "extra": {
+       "e2e_latency_s": 0.23,
+       "prefill_tokens_per_s": 128.26837691216363,
+       "decode_tokens_per_s": 37.03703703703704,
+       "time_to_first_token_s": 0.20269999999925495,
+       "time_per_output_token_s": 0.027
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Lima",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 26,
+      "total_tokens": 28,
+      "extra": {
+       "e2e_latency_s": 0.229,
+       "prefill_tokens_per_s": 128.52199703363442,
+       "decode_tokens_per_s": 38.16793892966962,
+       "time_to_first_token_s": 0.20230000000074505,
+       "time_per_output_token_s": 0.026200000001117586
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Lima",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 26,
+      "total_tokens": 28,
+      "extra": {
+       "e2e_latency_s": 0.228,
+       "prefill_tokens_per_s": 128.90431333711473,
+       "decode_tokens_per_s": 37.59398496030002,
+       "time_to_first_token_s": 0.20169999999925495,
+       "time_per_output_token_s": 0.026600000001490116
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Lima",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 26,
+      "total_tokens": 28,
+      "extra": {
+       "e2e_latency_s": 0.229,
+       "prefill_tokens_per_s": 128.84043607484642,
+       "decode_tokens_per_s": 37.45318352164438,
+       "time_to_first_token_s": 0.20180000000074505,
+       "time_per_output_token_s": 0.02669999999925494
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Lima",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 26,
+      "total_tokens": 28,
+      "extra": {
+       "e2e_latency_s": 0.228,
+       "prefill_tokens_per_s": 128.90431333592431,
+       "decode_tokens_per_s": 37.87878787825338,
+       "time_to_first_token_s": 0.2017000000011176,
+       "time_per_output_token_s": 0.026400000000372528
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Lima",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 26,
+      "total_tokens": 28,
+      "extra": {
+       "e2e_latency_s": 0.229,
+       "prefill_tokens_per_s": 128.649183572726,
+       "decode_tokens_per_s": 37.735849056603776,
+       "time_to_first_token_s": 0.20209999999962747,
+       "time_per_output_token_s": 0.0265
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "English → French (old)",
+   "runs": [
+    {
+     "T": 0,
+     "text": " Ma sœur âgée a acheté un beau camion bleu hier.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 18,
+      "prompt_tokens": 66,
+      "total_tokens": 84,
+      "extra": {
+       "e2e_latency_s": 0.996,
+       "prefill_tokens_per_s": 121.5693497880912,
+       "decode_tokens_per_s": 37.66895634795392,
+       "time_to_first_token_s": 0.5429000000003725,
+       "time_per_output_token_s": 0.026547058823792373
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Ma sœur aînée a acheté une jolie voiture bleue hier.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 19,
+      "prompt_tokens": 66,
+      "total_tokens": 85,
+      "extra": {
+       "e2e_latency_s": 1.025,
+       "prefill_tokens_per_s": 121.68141592911995,
+       "decode_tokens_per_s": 37.492189127148784,
+       "time_to_first_token_s": 0.5424000000003726,
+       "time_per_output_token_s": 0.026672222222305007
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Ma sœur âgée a acheté une belle voiture bleue hier.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 17,
+      "prompt_tokens": 66,
+      "total_tokens": 83,
+      "extra": {
+       "e2e_latency_s": 0.966,
+       "prefill_tokens_per_s": 121.77121771217712,
+       "decode_tokens_per_s": 37.86086133429498,
+       "time_to_first_token_s": 0.542,
+       "time_per_output_token_s": 0.026412500000209553
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Ma sœur âgée a acheté une belle voiture bleue hier.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 17,
+      "prompt_tokens": 66,
+      "total_tokens": 83,
+      "extra": {
+       "e2e_latency_s": 0.968,
+       "prefill_tokens_per_s": 121.63656468862018,
+       "decode_tokens_per_s": 37.7625678543485,
+       "time_to_first_token_s": 0.5425999999996275,
+       "time_per_output_token_s": 0.026481250000186266
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Ma sœur âgée a acheté une jolie voiture bleue hier.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 18,
+      "prompt_tokens": 66,
+      "total_tokens": 84,
+      "extra": {
+       "e2e_latency_s": 1.035,
+       "prefill_tokens_per_s": 121.65898617511522,
+       "decode_tokens_per_s": 34.65144720765889,
+       "time_to_first_token_s": 0.5425,
+       "time_per_output_token_s": 0.028858823529280285
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Ma sœur âgée a acheté une belle voiture bleue hier.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 17,
+      "prompt_tokens": 66,
+      "total_tokens": 83,
+      "extra": {
+       "e2e_latency_s": 0.97,
+       "prefill_tokens_per_s": 121.65898617511522,
+       "decode_tokens_per_s": 37.58515386428941,
+       "time_to_first_token_s": 0.5425,
+       "time_per_output_token_s": 0.026606249999953435
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Ma sœur mère a acheté une belle voiture bleue hier.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 66,
+      "total_tokens": 82,
+      "extra": {
+       "e2e_latency_s": 0.944,
+       "prefill_tokens_per_s": 121.4798453891211,
+       "decode_tokens_per_s": 37.54693366690879,
+       "time_to_first_token_s": 0.5433000000007451,
+       "time_per_output_token_s": 0.02663333333345751
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Ma sœur plus âgée a acheté un beau camion bleu hier.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 19,
+      "prompt_tokens": 66,
+      "total_tokens": 85,
+      "extra": {
+       "e2e_latency_s": 1.027,
+       "prefill_tokens_per_s": 121.30123139137143,
+       "decode_tokens_per_s": 37.38317756994884,
+       "time_to_first_token_s": 0.5440999999996274,
+       "time_per_output_token_s": 0.026750000000103483
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Ma soeur de 30 ans a acheté un joli voiturie bleu hier.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 21,
+      "prompt_tokens": 66,
+      "total_tokens": 87,
+      "extra": {
+       "e2e_latency_s": 1.078,
+       "prefill_tokens_per_s": 121.63656468862018,
+       "decode_tokens_per_s": 37.50234389657212,
+       "time_to_first_token_s": 0.5425999999996275,
+       "time_per_output_token_s": 0.026664999999944122
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "made-up language (old)",
+   "runs": [
+    {
+     "T": 0,
+     "text": " Nam sula pim kina tal.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 106,
+      "total_tokens": 115,
+      "extra": {
+       "e2e_latency_s": 0.939,
+       "prefill_tokens_per_s": 145.9050240880936,
+       "decode_tokens_per_s": 37.896731406314274,
+       "time_to_first_token_s": 0.7265,
+       "time_per_output_token_s": 0.02638750000041909
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Nam sula vek pim tal.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 106,
+      "total_tokens": 115,
+      "extra": {
+       "e2e_latency_s": 0.945,
+       "prefill_tokens_per_s": 145.80467675378267,
+       "decode_tokens_per_s": 36.866359447953954,
+       "time_to_first_token_s": 0.727,
+       "time_per_output_token_s": 0.027124999999301506
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Nam sula pim kina tal.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 106,
+      "total_tokens": 115,
+      "extra": {
+       "e2e_latency_s": 0.942,
+       "prefill_tokens_per_s": 145.88494357250565,
+       "decode_tokens_per_s": 37.36571695508415,
+       "time_to_first_token_s": 0.7266000000014902,
+       "time_per_output_token_s": 0.026762499999720607
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Nam sula pim kina tal.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 106,
+      "total_tokens": 115,
+      "extra": {
+       "e2e_latency_s": 0.941,
+       "prefill_tokens_per_s": 146.0256233640248,
+       "decode_tokens_per_s": 37.19200371926479,
+       "time_to_first_token_s": 0.7259000000003726,
+       "time_per_output_token_s": 0.02688749999995343
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Nam sula pim kina tal.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 106,
+      "total_tokens": 115,
+      "extra": {
+       "e2e_latency_s": 0.944,
+       "prefill_tokens_per_s": 145.92511013245795,
+       "decode_tokens_per_s": 36.79852805881459,
+       "time_to_first_token_s": 0.7263999999985099,
+       "time_per_output_token_s": 0.027175000000046565
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Nam sula pim kina tal.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 106,
+      "total_tokens": 115,
+      "extra": {
+       "e2e_latency_s": 0.944,
+       "prefill_tokens_per_s": 146.32799558247584,
+       "decode_tokens_per_s": 36.5296803652968,
+       "time_to_first_token_s": 0.7244000000003725,
+       "time_per_output_token_s": 0.027375000000000003
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Nam sula kina tal.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 7,
+      "prompt_tokens": 106,
+      "total_tokens": 113,
+      "extra": {
+       "e2e_latency_s": 0.893,
+       "prefill_tokens_per_s": 145.84479911927812,
+       "decode_tokens_per_s": 36.23188405805252,
+       "time_to_first_token_s": 0.7268000000007451,
+       "time_per_output_token_s": 0.02759999999993791
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Nam pim kina tal sula.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 106,
+      "total_tokens": 115,
+      "extra": {
+       "e2e_latency_s": 0.946,
+       "prefill_tokens_per_s": 145.86486858415947,
+       "decode_tokens_per_s": 36.7816091954023,
+       "time_to_first_token_s": 0.7266999999992549,
+       "time_per_output_token_s": 0.027187500000000003
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Nam pim kina tal.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 7,
+      "prompt_tokens": 106,
+      "total_tokens": 113,
+      "extra": {
+       "e2e_latency_s": 0.887,
+       "prefill_tokens_per_s": 146.10613370089592,
+       "decode_tokens_per_s": 37.15170278594922,
+       "time_to_first_token_s": 0.7255,
+       "time_per_output_token_s": 0.026916666666977108
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "syllogisms (old)",
+   "runs": [
+    {
+     "T": 0,
+     "text": " this teapot is made of plinth.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 91,
+      "total_tokens": 100,
+      "extra": {
+       "e2e_latency_s": 0.81,
+       "prefill_tokens_per_s": 162.44198500503117,
+       "decode_tokens_per_s": 32.16726980283092,
+       "time_to_first_token_s": 0.5602000000011176,
+       "time_per_output_token_s": 0.031087500000139698
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " this teapot is made of plinth.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 91,
+      "total_tokens": 100,
+      "extra": {
+       "e2e_latency_s": 0.773,
+       "prefill_tokens_per_s": 162.29712858893993,
+       "decode_tokens_per_s": 37.77148253055646,
+       "time_to_first_token_s": 0.5607000000011176,
+       "time_per_output_token_s": 0.02647500000009313
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " this teapot is made of plinth.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 91,
+      "total_tokens": 100,
+      "extra": {
+       "e2e_latency_s": 0.776,
+       "prefill_tokens_per_s": 162.49999999999997,
+       "decode_tokens_per_s": 37.27865796837786,
+       "time_to_first_token_s": 0.56,
+       "time_per_output_token_s": 0.02682499999995343
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " this teapot is made of plinth.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 91,
+      "total_tokens": 100,
+      "extra": {
+       "e2e_latency_s": 0.777,
+       "prefill_tokens_per_s": 161.9793520829139,
+       "decode_tokens_per_s": 37.22661703111276,
+       "time_to_first_token_s": 0.5617999999988824,
+       "time_per_output_token_s": 0.026862500000046568
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " this teapot is made of plinth.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 91,
+      "total_tokens": 100,
+      "extra": {
+       "e2e_latency_s": 0.776,
+       "prefill_tokens_per_s": 162.18142933480368,
+       "decode_tokens_per_s": 37.41814780122743,
+       "time_to_first_token_s": 0.5611000000014901,
+       "time_per_output_token_s": 0.026725000000325964
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " this teapot is made of plinth.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 91,
+      "total_tokens": 100,
+      "extra": {
+       "e2e_latency_s": 0.775,
+       "prefill_tokens_per_s": 162.26818830274848,
+       "decode_tokens_per_s": 37.40065451204019,
+       "time_to_first_token_s": 0.5607999999988824,
+       "time_per_output_token_s": 0.026737499999580902
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " this teapot is made of plinth.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 91,
+      "total_tokens": 100,
+      "extra": {
+       "e2e_latency_s": 0.777,
+       "prefill_tokens_per_s": 162.06589492430987,
+       "decode_tokens_per_s": 37.19200371958684,
+       "time_to_first_token_s": 0.5615,
+       "time_per_output_token_s": 0.026887499999720604
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " this teapot is made of plinth.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 91,
+      "total_tokens": 100,
+      "extra": {
+       "e2e_latency_s": 0.777,
+       "prefill_tokens_per_s": 162.32607920096407,
+       "decode_tokens_per_s": 37.14020427138042,
+       "time_to_first_token_s": 0.5605999999996275,
+       "time_per_output_token_s": 0.026924999999813737
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " this teapot is made of plinth.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 91,
+      "total_tokens": 100,
+      "extra": {
+       "e2e_latency_s": 0.777,
+       "prefill_tokens_per_s": 161.92170818505338,
+       "decode_tokens_per_s": 37.24394785802085,
+       "time_to_first_token_s": 0.562,
+       "time_per_output_token_s": 0.02685000000032596
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "glorb-color",
+   "runs": [
+    {
+     "T": 0,
+     "text": " black",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 48,
+      "total_tokens": 50,
+      "extra": {
+       "e2e_latency_s": 0.393,
+       "prefill_tokens_per_s": 131.29102844585438,
+       "decode_tokens_per_s": 37.59398496293252,
+       "time_to_first_token_s": 0.3656000000014901,
+       "time_per_output_token_s": 0.02659999999962747
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " black",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 48,
+      "total_tokens": 50,
+      "extra": {
+       "e2e_latency_s": 0.393,
+       "prefill_tokens_per_s": 131.0401310398645,
+       "decode_tokens_per_s": 37.59398496293252,
+       "time_to_first_token_s": 0.3663000000007451,
+       "time_per_output_token_s": 0.02659999999962747
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " black",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 48,
+      "total_tokens": 50,
+      "extra": {
+       "e2e_latency_s": 0.392,
+       "prefill_tokens_per_s": 131.43483022960874,
+       "decode_tokens_per_s": 37.3134328373769,
+       "time_to_first_token_s": 0.3652000000011176,
+       "time_per_output_token_s": 0.026799999998882412
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " black",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 48,
+      "total_tokens": 50,
+      "extra": {
+       "e2e_latency_s": 0.394,
+       "prefill_tokens_per_s": 130.64779531832153,
+       "decode_tokens_per_s": 37.59398496293252,
+       "time_to_first_token_s": 0.36740000000037254,
+       "time_per_output_token_s": 0.02659999999962747
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " black",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 48,
+      "total_tokens": 50,
+      "extra": {
+       "e2e_latency_s": 0.392,
+       "prefill_tokens_per_s": 131.29102844652328,
+       "decode_tokens_per_s": 38.314176245757594,
+       "time_to_first_token_s": 0.36559999999962745,
+       "time_per_output_token_s": 0.02609999999962747
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " black",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 48,
+      "total_tokens": 50,
+      "extra": {
+       "e2e_latency_s": 0.394,
+       "prefill_tokens_per_s": 130.57671381883958,
+       "decode_tokens_per_s": 37.878787880925906,
+       "time_to_first_token_s": 0.3676000000014901,
+       "time_per_output_token_s": 0.026399999998509883
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " black",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 48,
+      "total_tokens": 50,
+      "extra": {
+       "e2e_latency_s": 0.392,
+       "prefill_tokens_per_s": 131.4348302302791,
+       "decode_tokens_per_s": 37.735849056603776,
+       "time_to_first_token_s": 0.36519999999925495,
+       "time_per_output_token_s": 0.0265
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " black",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 48,
+      "total_tokens": 50,
+      "extra": {
+       "e2e_latency_s": 0.392,
+       "prefill_tokens_per_s": 131.18338343796427,
+       "decode_tokens_per_s": 38.16793892966962,
+       "time_to_first_token_s": 0.36590000000037254,
+       "time_per_output_token_s": 0.026200000001117586
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " black",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 48,
+      "total_tokens": 50,
+      "extra": {
+       "e2e_latency_s": 0.394,
+       "prefill_tokens_per_s": 130.79019073569484,
+       "decode_tokens_per_s": 37.45318351903157,
+       "time_to_first_token_s": 0.367,
+       "time_per_output_token_s": 0.026700000001117587
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "triples",
+   "runs": [
+    {
+     "T": 0,
+     "text": "vegetable:green",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 4,
+      "prompt_tokens": 37,
+      "total_tokens": 41,
+      "extra": {
+       "e2e_latency_s": 0.437,
+       "prefill_tokens_per_s": 103.8742279614933,
+       "decode_tokens_per_s": 37.5,
+       "time_to_first_token_s": 0.35620000000111757,
+       "time_per_output_token_s": 0.02666666666666667
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": "vegetable:purple",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 37,
+      "total_tokens": 42,
+      "extra": {
+       "e2e_latency_s": 0.463,
+       "prefill_tokens_per_s": 103.93258426966293,
+       "decode_tokens_per_s": 37.38317757009346,
+       "time_to_first_token_s": 0.356,
+       "time_per_output_token_s": 0.02675
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": "vegetable:green",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 4,
+      "prompt_tokens": 37,
+      "total_tokens": 41,
+      "extra": {
+       "e2e_latency_s": 0.434,
+       "prefill_tokens_per_s": 104.07876230661041,
+       "decode_tokens_per_s": 38.21656050955415,
+       "time_to_first_token_s": 0.3555,
+       "time_per_output_token_s": 0.02616666666666666
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": "vegetable:green",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 4,
+      "prompt_tokens": 37,
+      "total_tokens": 41,
+      "extra": {
+       "e2e_latency_s": 0.436,
+       "prefill_tokens_per_s": 103.81593714916197,
+       "decode_tokens_per_s": 37.735849056603776,
+       "time_to_first_token_s": 0.35640000000037253,
+       "time_per_output_token_s": 0.0265
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": "vegetable:green",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 4,
+      "prompt_tokens": 37,
+      "total_tokens": 41,
+      "extra": {
+       "e2e_latency_s": 0.436,
+       "prefill_tokens_per_s": 103.90339792204074,
+       "decode_tokens_per_s": 37.59398496293251,
+       "time_to_first_token_s": 0.3560999999996275,
+       "time_per_output_token_s": 0.026599999999627474
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": "vegetable:green",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 4,
+      "prompt_tokens": 37,
+      "total_tokens": 41,
+      "extra": {
+       "e2e_latency_s": 0.436,
+       "prefill_tokens_per_s": 103.99100618303125,
+       "decode_tokens_per_s": 37.83102143722338,
+       "time_to_first_token_s": 0.3558000000007451,
+       "time_per_output_token_s": 0.026433333333581683
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": "vegetable:blue",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 37,
+      "total_tokens": 42,
+      "extra": {
+       "e2e_latency_s": 0.462,
+       "prefill_tokens_per_s": 104.07876230661041,
+       "decode_tokens_per_s": 37.77148253122081,
+       "time_to_first_token_s": 0.3555,
+       "time_per_output_token_s": 0.02647499999962747
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": "vegetable:green",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 4,
+      "prompt_tokens": 37,
+      "total_tokens": 41,
+      "extra": {
+       "e2e_latency_s": 0.434,
+       "prefill_tokens_per_s": 104.07876230661041,
+       "decode_tokens_per_s": 37.92667509499531,
+       "time_to_first_token_s": 0.3555,
+       "time_per_output_token_s": 0.02636666666654249
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": "vegetable:green",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 4,
+      "prompt_tokens": 37,
+      "total_tokens": 41,
+      "extra": {
+       "e2e_latency_s": 0.436,
+       "prefill_tokens_per_s": 103.78681626928471,
+       "decode_tokens_per_s": 38.21656050955414,
+       "time_to_first_token_s": 0.3565,
+       "time_per_output_token_s": 0.026166666666666668
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "who-to-call",
+   "runs": [
+    {
+     "T": 0,
+     "text": " mechanic",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 32,
+      "total_tokens": 34,
+      "extra": {
+       "e2e_latency_s": 0.235,
+       "prefill_tokens_per_s": 153.69836695402608,
+       "decode_tokens_per_s": 37.87878787825338,
+       "time_to_first_token_s": 0.20820000000111757,
+       "time_per_output_token_s": 0.026400000000372528
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " mechanic",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 32,
+      "total_tokens": 34,
+      "extra": {
+       "e2e_latency_s": 0.234,
+       "prefill_tokens_per_s": 153.69836695540113,
+       "decode_tokens_per_s": 37.59398496030002,
+       "time_to_first_token_s": 0.20819999999925495,
+       "time_per_output_token_s": 0.026600000001490116
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " mechanic",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 32,
+      "total_tokens": 34,
+      "extra": {
+       "e2e_latency_s": 0.234,
+       "prefill_tokens_per_s": 153.84615384615384,
+       "decode_tokens_per_s": 37.87878787825338,
+       "time_to_first_token_s": 0.208,
+       "time_per_output_token_s": 0.026400000000372528
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " mechanic",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 32,
+      "total_tokens": 34,
+      "extra": {
+       "e2e_latency_s": 0.235,
+       "prefill_tokens_per_s": 153.62457993223975,
+       "decode_tokens_per_s": 37.45318352164438,
+       "time_to_first_token_s": 0.20830000000074506,
+       "time_per_output_token_s": 0.02669999999925494
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " mechanic",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 32,
+      "total_tokens": 34,
+      "extra": {
+       "e2e_latency_s": 0.234,
+       "prefill_tokens_per_s": 154.66408893157265,
+       "decode_tokens_per_s": 37.45318351903157,
+       "time_to_first_token_s": 0.20690000000037254,
+       "time_per_output_token_s": 0.026700000001117587
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " mechanic",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 32,
+      "total_tokens": 34,
+      "extra": {
+       "e2e_latency_s": 0.235,
+       "prefill_tokens_per_s": 153.77222489215418,
+       "decode_tokens_per_s": 37.735849056603776,
+       "time_to_first_token_s": 0.20809999999962747,
+       "time_per_output_token_s": 0.0265
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " mechanic",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 32,
+      "total_tokens": 34,
+      "extra": {
+       "e2e_latency_s": 0.233,
+       "prefill_tokens_per_s": 154.44015444070976,
+       "decode_tokens_per_s": 38.759689921361314,
+       "time_to_first_token_s": 0.20719999999925495,
+       "time_per_output_token_s": 0.025800000000745057
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " mechanic",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 32,
+      "total_tokens": 34,
+      "extra": {
+       "e2e_latency_s": 0.235,
+       "prefill_tokens_per_s": 153.55086372333395,
+       "decode_tokens_per_s": 37.17472119165036,
+       "time_to_first_token_s": 0.20840000000037254,
+       "time_per_output_token_s": 0.026899999998509883
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " mechanic",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 32,
+      "total_tokens": 34,
+      "extra": {
+       "e2e_latency_s": 0.235,
+       "prefill_tokens_per_s": 153.9942252173826,
+       "decode_tokens_per_s": 37.59398496293252,
+       "time_to_first_token_s": 0.2077999999988824,
+       "time_per_output_token_s": 0.02659999999962747
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "alice-infant",
+   "runs": [
+    {
+     "T": 0,
+     "text": " A pig.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 103,
+      "total_tokens": 106,
+      "extra": {
+       "e2e_latency_s": 0.779,
+       "prefill_tokens_per_s": 141.8928227031429,
+       "decode_tokens_per_s": 37.593984961616265,
+       "time_to_first_token_s": 0.7258999999985098,
+       "time_per_output_token_s": 0.026600000000558795
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " A pig",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 103,
+      "total_tokens": 106,
+      "extra": {
+       "e2e_latency_s": 0.779,
+       "prefill_tokens_per_s": 142.22590444643185,
+       "decode_tokens_per_s": 36.76470588210118,
+       "time_to_first_token_s": 0.724199999999255,
+       "time_per_output_token_s": 0.027200000000186263
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " A pig.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 103,
+      "total_tokens": 106,
+      "extra": {
+       "e2e_latency_s": 0.779,
+       "prefill_tokens_per_s": 141.81467713088048,
+       "decode_tokens_per_s": 37.664783426438326,
+       "time_to_first_token_s": 0.7262999999988824,
+       "time_per_output_token_s": 0.026550000000745057
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " A pig.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 103,
+      "total_tokens": 106,
+      "extra": {
+       "e2e_latency_s": 0.785,
+       "prefill_tokens_per_s": 142.24554619535007,
+       "decode_tokens_per_s": 33.50083752031089,
+       "time_to_first_token_s": 0.7240999999996275,
+       "time_per_output_token_s": 0.02985000000055879
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " A pig.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 103,
+      "total_tokens": 106,
+      "extra": {
+       "e2e_latency_s": 0.81,
+       "prefill_tokens_per_s": 136.24338624338625,
+       "decode_tokens_per_s": 37.313432834783555,
+       "time_to_first_token_s": 0.756,
+       "time_per_output_token_s": 0.026800000000745058
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " A pig.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 103,
+      "total_tokens": 106,
+      "extra": {
+       "e2e_latency_s": 0.78,
+       "prefill_tokens_per_s": 141.75612441515665,
+       "decode_tokens_per_s": 37.03703703703704,
+       "time_to_first_token_s": 0.7265999999996274,
+       "time_per_output_token_s": 0.027
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " A pig",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 103,
+      "total_tokens": 106,
+      "extra": {
+       "e2e_latency_s": 0.781,
+       "prefill_tokens_per_s": 141.87327823691462,
+       "decode_tokens_per_s": 36.96857671005123,
+       "time_to_first_token_s": 0.726,
+       "time_per_output_token_s": 0.027049999999813737
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " A pig.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 103,
+      "total_tokens": 106,
+      "extra": {
+       "e2e_latency_s": 0.777,
+       "prefill_tokens_per_s": 142.3831904892825,
+       "decode_tokens_per_s": 37.593984961616265,
+       "time_to_first_token_s": 0.7234000000003725,
+       "time_per_output_token_s": 0.026600000000558795
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " A pig.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 103,
+      "total_tokens": 106,
+      "extra": {
+       "e2e_latency_s": 0.777,
+       "prefill_tokens_per_s": 142.42256637182814,
+       "decode_tokens_per_s": 37.45318351903157,
+       "time_to_first_token_s": 0.723199999999255,
+       "time_per_output_token_s": 0.026700000001117587
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hp-firebolt",
+   "runs": [
+    {
+     "T": 0,
+     "text": " Sirius Black.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 89,
+      "total_tokens": 92,
+      "extra": {
+       "e2e_latency_s": 0.614,
+       "prefill_tokens_per_s": 159.07059874888293,
+       "decode_tokens_per_s": 36.90036900419729,
+       "time_to_first_token_s": 0.5595,
+       "time_per_output_token_s": 0.02709999999962747
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Sirius Black, Harry's godfather.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 89,
+      "total_tokens": 97,
+      "extra": {
+       "e2e_latency_s": 0.745,
+       "prefill_tokens_per_s": 159.24136697072942,
+       "decode_tokens_per_s": 37.735849056603776,
+       "time_to_first_token_s": 0.5589000000003725,
+       "time_per_output_token_s": 0.0265
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Sirius Black.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 89,
+      "total_tokens": 92,
+      "extra": {
+       "e2e_latency_s": 0.615,
+       "prefill_tokens_per_s": 158.53224082639997,
+       "decode_tokens_per_s": 37.593984961616265,
+       "time_to_first_token_s": 0.5614000000003725,
+       "time_per_output_token_s": 0.026600000000558795
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Sirius Black.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 89,
+      "total_tokens": 92,
+      "extra": {
+       "e2e_latency_s": 0.613,
+       "prefill_tokens_per_s": 158.95695659928697,
+       "decode_tokens_per_s": 37.73584905792997,
+       "time_to_first_token_s": 0.5599000000003725,
+       "time_per_output_token_s": 0.026499999999068678
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Sirius Black, Harry's godfather.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 89,
+      "total_tokens": 97,
+      "extra": {
+       "e2e_latency_s": 0.748,
+       "prefill_tokens_per_s": 158.8151320484312,
+       "decode_tokens_per_s": 37.57380568959745,
+       "time_to_first_token_s": 0.5604000000003725,
+       "time_per_output_token_s": 0.02661428571439215
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Sirius Black.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 89,
+      "total_tokens": 92,
+      "extra": {
+       "e2e_latency_s": 0.615,
+       "prefill_tokens_per_s": 159.01375737023133,
+       "decode_tokens_per_s": 36.42987249519907,
+       "time_to_first_token_s": 0.5596999999992549,
+       "time_per_output_token_s": 0.027450000000186263
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Sirius Black, Harry's godfather.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 8,
+      "prompt_tokens": 89,
+      "total_tokens": 97,
+      "extra": {
+       "e2e_latency_s": 0.749,
+       "prefill_tokens_per_s": 158.78679750223014,
+       "decode_tokens_per_s": 37.2340425542982,
+       "time_to_first_token_s": 0.5605,
+       "time_per_output_token_s": 0.026857142856344583
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Sirius Black.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 89,
+      "total_tokens": 92,
+      "extra": {
+       "e2e_latency_s": 0.616,
+       "prefill_tokens_per_s": 158.70185449389686,
+       "decode_tokens_per_s": 36.630036631536164,
+       "time_to_first_token_s": 0.5607999999988824,
+       "time_per_output_token_s": 0.027299999998882413
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Sirius Black.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 89,
+      "total_tokens": 92,
+      "extra": {
+       "e2e_latency_s": 0.615,
+       "prefill_tokens_per_s": 158.92857142857142,
+       "decode_tokens_per_s": 36.49635036570781,
+       "time_to_first_token_s": 0.56,
+       "time_per_output_token_s": 0.027399999999441205
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hp-whydoe",
+   "runs": [
+    {
+     "T": 0,
+     "text": " Snape was a Death Eater who was present at the murder of Lily and James Potter. He was also present at the murder of his own mother, Narcissa, by Lily. Snape was also present",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 96,
+      "total_tokens": 136,
+      "extra": {
+       "e2e_latency_s": 1.626,
+       "prefill_tokens_per_s": 170.12227538577022,
+       "decode_tokens_per_s": 36.86897334106499,
+       "time_to_first_token_s": 0.5642999999988824,
+       "time_per_output_token_s": 0.027123076922952752
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Snape was with Lily in Godric's Hollow when Voldemort tried to kill them both. Snape hid Lily and tried to protect her from the curse, but it rebounded and killed him. Snape refused to",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 96,
+      "total_tokens": 136,
+      "extra": {
+       "e2e_latency_s": 1.632,
+       "prefill_tokens_per_s": 170.15242821716905,
+       "decode_tokens_per_s": 36.67481662596827,
+       "time_to_first_token_s": 0.564199999999255,
+       "time_per_output_token_s": 0.027266666666628456
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Snape was the one who saved Lily and Harry the night Voldemort attacked them.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 15,
+      "prompt_tokens": 96,
+      "total_tokens": 111,
+      "extra": {
+       "e2e_latency_s": 0.946,
+       "prefill_tokens_per_s": 170.12227538520867,
+       "decode_tokens_per_s": 36.890645586478826,
+       "time_to_first_token_s": 0.5643000000007451,
+       "time_per_output_token_s": 0.027107142857009808
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Snape was a Death Eater who was involved in Lily's death (she was killed by Snape's sidekick, Peter Pettigrew). Snape had a \"prophetic dream\" of his wife",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 96,
+      "total_tokens": 136,
+      "extra": {
+       "e2e_latency_s": 1.656,
+       "prefill_tokens_per_s": 169.85138004268674,
+       "decode_tokens_per_s": 35.895075932076004,
+       "time_to_first_token_s": 0.565199999999255,
+       "time_per_output_token_s": 0.027858974358831078
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Snape was raised by his mother, Lily.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 96,
+      "total_tokens": 105,
+      "extra": {
+       "e2e_latency_s": 0.783,
+       "prefill_tokens_per_s": 169.7912981958556,
+       "decode_tokens_per_s": 36.86635944668816,
+       "time_to_first_token_s": 0.5654000000003725,
+       "time_per_output_token_s": 0.02712500000023283
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Snape was in love with Lily and sought revenge on Dumbledore for breaking them up.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 16,
+      "prompt_tokens": 96,
+      "total_tokens": 112,
+      "extra": {
+       "e2e_latency_s": 0.974,
+       "prefill_tokens_per_s": 170.001770852004,
+       "decode_tokens_per_s": 36.845983787800854,
+       "time_to_first_token_s": 0.5646999999992549,
+       "time_per_output_token_s": 0.027139999999975163
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Snape was watching as Lily Potter was killed by Voldemort.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 11,
+      "prompt_tokens": 96,
+      "total_tokens": 107,
+      "extra": {
+       "e2e_latency_s": 0.837,
+       "prefill_tokens_per_s": 170.00177085144324,
+       "decode_tokens_per_s": 36.8595650570311,
+       "time_to_first_token_s": 0.5647000000011176,
+       "time_per_output_token_s": 0.027130000000074504
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Snape was the only one who knew the secret behind Lily's Patronus.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 15,
+      "prompt_tokens": 96,
+      "total_tokens": 111,
+      "extra": {
+       "e2e_latency_s": 0.941,
+       "prefill_tokens_per_s": 170.36379769299023,
+       "decode_tokens_per_s": 37.21424774026872,
+       "time_to_first_token_s": 0.5635,
+       "time_per_output_token_s": 0.02687142857164145
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " Snape loved Lily, and he was there when she died. The Patronus is a way for him to remember her.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 24,
+      "prompt_tokens": 96,
+      "total_tokens": 120,
+      "extra": {
+       "e2e_latency_s": 1.192,
+       "prefill_tokens_per_s": 170.09213323872544,
+       "decode_tokens_per_s": 36.81177976948235,
+       "time_to_first_token_s": 0.5644000000003725,
+       "time_per_output_token_s": 0.027165217391336743
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "longer chain (Mia)",
+   "runs": [
+    {
+     "T": 0,
+     "text": " She has 7 × 6 = 42 dollars. She spent 15 dollars, so she has 42 - 15 = 27 dollars left. The answer is 27.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 38,
+      "prompt_tokens": 162,
+      "total_tokens": 200,
+      "extra": {
+       "e2e_latency_s": 2.103,
+       "prefill_tokens_per_s": 150.27829313543597,
+       "decode_tokens_per_s": 36.24963260549831,
+       "time_to_first_token_s": 1.078,
+       "time_per_output_token_s": 0.027586486486164297
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " She has saved 7 × 6 = 42 dollars. She spent 15 dollars. She has 42 − 15 = 27 dollars left. The answer is 27.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 38,
+      "prompt_tokens": 162,
+      "total_tokens": 200,
+      "extra": {
+       "e2e_latency_s": 2.145,
+       "prefill_tokens_per_s": 150.1668520579976,
+       "decode_tokens_per_s": 34.856335374470085,
+       "time_to_first_token_s": 1.0787999999988824,
+       "time_per_output_token_s": 0.028689189189189192
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " She has 7 + 7 + 7 + 7 + 7 + 7 = 42 dollars. She spent 15 dollars, so she has 42 - 15 = 27 dollars left. The answer is 27.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 50,
+      "prompt_tokens": 162,
+      "total_tokens": 212,
+      "extra": {
+       "e2e_latency_s": 2.433,
+       "prefill_tokens_per_s": 150.3480278422274,
+       "decode_tokens_per_s": 36.27211488631202,
+       "time_to_first_token_s": 1.0775,
+       "time_per_output_token_s": 0.027569387755147667
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " She has 7 + 7 + 7 + 7 + 7 + 7 = 42 dollars. She spent 15 dollars, so she has 42 - 15 = 27 dollars left. The answer is 27.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 50,
+      "prompt_tokens": 162,
+      "total_tokens": 212,
+      "extra": {
+       "e2e_latency_s": 2.435,
+       "prefill_tokens_per_s": 150.2364833535824,
+       "decode_tokens_per_s": 36.26943005181347,
+       "time_to_first_token_s": 1.0782999999988825,
+       "time_per_output_token_s": 0.02757142857142857
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " She has $7 + $7 + $7 + $7 + $7 + $7 - $15 = $0 left. The answer is zero.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 32,
+      "prompt_tokens": 162,
+      "total_tokens": 194,
+      "extra": {
+       "e2e_latency_s": 1.936,
+       "prefill_tokens_per_s": 150.3061792539321,
+       "decode_tokens_per_s": 36.26579316796091,
+       "time_to_first_token_s": 1.077800000000745,
+       "time_per_output_token_s": 0.02757419354841113
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " She has 7 + 7 + 7 + 7 + 7 + 7 = 42 dollars. She spent 15 dollars on the book so she has 42 – 15 = 27 dollars left. The answer is 27.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 52,
+      "prompt_tokens": 162,
+      "total_tokens": 214,
+      "extra": {
+       "e2e_latency_s": 2.545,
+       "prefill_tokens_per_s": 150.3340757238827,
+       "decode_tokens_per_s": 34.88372093023257,
+       "time_to_first_token_s": 1.0775999999996275,
+       "time_per_output_token_s": 0.028666666666666656
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " She has saved $7 × 6 = $42. She has spent $15, so she has $42 – $15 = $27 left. The answer is $27.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 37,
+      "prompt_tokens": 162,
+      "total_tokens": 199,
+      "extra": {
+       "e2e_latency_s": 2.091,
+       "prefill_tokens_per_s": 149.17127071823202,
+       "decode_tokens_per_s": 35.949670461273854,
+       "time_to_first_token_s": 1.086,
+       "time_per_output_token_s": 0.02781666666672876
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " She has 7 × 6 = 42 dollars. She spent 15 dollars, so she has 42 − 15 = 27 dollars left. The answer is 27.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 38,
+      "prompt_tokens": 162,
+      "total_tokens": 200,
+      "extra": {
+       "e2e_latency_s": 2.101,
+       "prefill_tokens_per_s": 150.2364833535824,
+       "decode_tokens_per_s": 36.32436677814305,
+       "time_to_first_token_s": 1.0782999999988825,
+       "time_per_output_token_s": 0.02752972972956863
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " She started with seven dollars. She spent fifteen dollars. So she has seven - 15 = -8 dollars left. The answer is -8.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 30,
+      "prompt_tokens": 162,
+      "total_tokens": 192,
+      "extra": {
+       "e2e_latency_s": 1.878,
+       "prefill_tokens_per_s": 150.3340757238827,
+       "decode_tokens_per_s": 36.38188433054575,
+       "time_to_first_token_s": 1.0775999999996275,
+       "time_per_output_token_s": 0.027486206896667337
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "wallSeconds": 185.236,
+ "chrome": "Chrome/158.0.8127.88",
+ "gpu": {
+  "vendor": "nvidia",
+  "architecture": "ampere",
+  "description": "",
+  "shaderF16": false,
+  "maxBufferSize": 4294967292,
+  "maxStorageBufferBindingSize": 2147483644
+ },
+ "machine": {
+  "platform": "linux",
+  "arch": "x64",
+  "cpus": "AMD Ryzen 7 5700G with Radeon Graphics",
+  "totalMemGB": 62.09856414794922,
+  "minFreeMemGB": 50.542415618896484
+ }
+}

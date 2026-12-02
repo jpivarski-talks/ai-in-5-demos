@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Start a local base (not instruction-tuned) language model for Demo 5.
+# Start a local base (not instruction-tuned) language model for Demo 5. Optional: the demo now runs
+# Llama-3.2-3B base in the browser (common/llm-host.js); set ⚙ → endpoint to http://localhost:8080 to use this instead.
 #
 # Needs llama.cpp's llama-server: on a Mac, `brew install llama.cpp`
 # (or download a release from https://github.com/ggml-org/llama.cpp/releases).

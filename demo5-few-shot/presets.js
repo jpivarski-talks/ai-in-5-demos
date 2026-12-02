@@ -1,7 +1,8 @@
 // Prompts for Demo 5. A preset only fills in the text box: completing it behaves exactly as
 // if it had been typed by hand (same temperature, same max tokens, no special stopping rules).
-// The one exception is "verbatim", which also turns on a check of the completion against the
-// book's own text (alice.js); typing in the box or choosing another preset turns it off.
+// A preset with `verbatim: () => text` also turns on a check of the completion against that text,
+// highlighting the differences (there was one for the opening of Alice, alice.js, while the model was
+// Llama-2-13B; Llama-3.2-3B doesn't reproduce the book closely enough).
 // Chosen from prep/few-shot-candidates.md (tested on Llama-2-13B, the default in serve-llm.sh).
 window.PRESETS = [
   {
@@ -20,12 +21,6 @@ window.PRESETS = [
     // the same fact, as a sentence to finish, with no examples (8/8 at temperature 0.5)
     label: "cloze",
     prompt: "In Alice's Adventures in Wonderland, the Queen of Hearts often says,",
-  },
-  {
-    // the first sentence of the book: the model continues it word for word, for pages
-    label: "verbatim",
-    prompt: "Alice was beginning to get very tired of sitting by her sister on the bank, and",
-    verbatim: () => window.ALICE,
   },
   {
     // a task that doesn't exist as flashcards (46/48 at temperature 0.5 over 6 inputs);

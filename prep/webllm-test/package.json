@@ -1,0 +1,9 @@
+{
+  "name": "webllm-test",
+  "private": true,
+  "type": "module",
+  "description": "Tests Demo 5's in-browser base model (WebLLM + Llama-3.2-3B base); see MAC-TEST.md",
+  "dependencies": {
+    "puppeteer-core": "24.43.1"
+  }
+}
