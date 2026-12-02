@@ -1,0 +1,23 @@
+  Start to fetch params
+  Fetching param cache[17/58]: 460MB fetched. 26% completed, 16 secs elapsed. It can take a while when we first visit this page to populate the cache. Later refreshes will become faster.
+  Fetching param cache[44/58]: 1360MB fetched. 78% completed, 31 secs elapsed. It can take a while when we first visit this page to populate the cache. Later refreshes will become faster.
+  done few-shot (alice-queen)
+  done cloze (queen)
+  done verbatim (alice)
+  done ingredients
+  done category
+  done emotion
+  done chain of reasoning
+  done letter count
+  done capitals (old)
+  done English → French (old)
+  done made-up language (old)
+  done syllogisms (old)
+  done glorb-color
+  done triples
+  done who-to-call
+  done alice-infant
+  done hp-firebolt
+  done hp-whydoe
+  done longer chain (Mia)
+wrote /Users/jpivarski/dsi/ai-in-5-demos/prep/webllm-test/results-mac/Llama-3.2-3B-base-q4f32_1-MLC.json: load 45.2 s (downloaded), min free memory 0.0 GB

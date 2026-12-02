@@ -1,0 +1,443 @@
+{
+ "model": "Llama-3.2-3B-base-q4f32_1-MLC",
+ "url": "https://huggingface.co/jpivarski/Llama-3.2-3B-base-q4f32_1-MLC",
+ "cachedBefore": true,
+ "loadSeconds": 5.901700000286103,
+ "results": [
+  {
+   "id": "few-shot (alice-queen)",
+   "runs": [
+    {
+     "T": 0,
+     "text": " Off with his head!",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 5,
+      "prompt_tokens": 100,
+      "total_tokens": 105,
+      "extra": {
+       "e2e_latency_s": 4.789,
+       "prefill_tokens_per_s": 24.482201437266998,
+       "decode_tokens_per_s": 5.770340451674271,
+       "time_to_first_token_s": 4.08460000038147,
+       "time_per_output_token_s": 0.1732999999523163
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "cloze (queen)",
+   "runs": [
+    {
+     "T": 0,
+     "text": " \"Off with his head!\" But in the real world, the head is often the most important part of the body.",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 24,
+      "prompt_tokens": 15,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 5.398,
+       "prefill_tokens_per_s": 18.308311980029355,
+       "decode_tokens_per_s": 5.035026269702276,
+       "time_to_first_token_s": 0.8192999997138977,
+       "time_per_output_token_s": 0.19860869565217393
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "verbatim (alice)",
+   "runs": [
+    {
+     "T": 0,
+     "text": " of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, and she could not understand either of them.\n\"Here,\" she said, \"if you're tired of sitting down, you can sit here, and I will sit there on the bank, and you can hold a conversation with me, like people do.\"\nAlice was not a bit sorry to hear this, as she felt quite sure she could have managed it; so she got upon the bank, and they both sat down.\n\"I suppose so,\" said Alice.\n\"Of course to be _on_ the other side of your face makes no difference,\" said Alice.\n\"Of course one doesn't _want_ to go _on_ the other side of one's face; so of course you wouldn't _want_ to go _through_ the other side of your face,\" said Alice.\n\"Of course you know what you want,\"",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 200,
+      "prompt_tokens": 18,
+      "total_tokens": 218,
+      "extra": {
+       "e2e_latency_s": 33.252,
+       "prefill_tokens_per_s": 22.329735754226377,
+       "decode_tokens_per_s": 6.148579338156694,
+       "time_to_first_token_s": 0.8061000003814697,
+       "time_per_output_token_s": 0.16263919598373333
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "ingredients",
+   "runs": [
+    {
+     "T": 0,
+     "text": " sushi",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 47,
+      "total_tokens": 49,
+      "extra": {
+       "e2e_latency_s": 1.068,
+       "prefill_tokens_per_s": 47.94450679763035,
+       "decode_tokens_per_s": 11.52073736516255,
+       "time_to_first_token_s": 0.9802999997138977,
+       "time_per_output_token_s": 0.08679999971389771
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "category",
+   "runs": [
+    {
+     "T": 0,
+     "text": " instruments",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 37,
+      "total_tokens": 39,
+      "extra": {
+       "e2e_latency_s": 1.078,
+       "prefill_tokens_per_s": 37.219595599840915,
+       "decode_tokens_per_s": 11.990407660149947,
+       "time_to_first_token_s": 0.9941000003814697,
+       "time_per_output_token_s": 0.08340000009536744
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "emotion",
+   "runs": [
+    {
+     "T": 0,
+     "text": " happy",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 45,
+      "total_tokens": 47,
+      "extra": {
+       "e2e_latency_s": 0.985,
+       "prefill_tokens_per_s": 49.91126886064764,
+       "decode_tokens_per_s": 12.019230796784692,
+       "time_to_first_token_s": 0.9015999999046326,
+       "time_per_output_token_s": 0.08319999980926514
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "chain of reasoning",
+   "runs": [
+    {
+     "T": 0,
+     "text": " Sam has 3 + 1 = 4 bicycles. Each bicycle has 2 wheels, so 4 bicycles have 4 × 2 = 8 wheels. The answer is 8.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 155,
+      "total_tokens": 195,
+      "extra": {
+       "e2e_latency_s": 6.58,
+       "prefill_tokens_per_s": 69.61286266354028,
+       "decode_tokens_per_s": 8.96325066949341,
+       "time_to_first_token_s": 2.2265999999046326,
+       "time_per_output_token_s": 0.11156666670090111
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "letter count",
+   "runs": [
+    {
+     "T": 0,
+     "text": " 8",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 32,
+      "total_tokens": 35,
+      "extra": {
+       "e2e_latency_s": 0.73,
+       "prefill_tokens_per_s": 59.204440333024976,
+       "decode_tokens_per_s": 10.542962583083344,
+       "time_to_first_token_s": 0.5405,
+       "time_per_output_token_s": 0.09484999990463257
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "capitals (old)",
+   "runs": [
+    {
+     "T": 0,
+     "text": " Lima",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 26,
+      "total_tokens": 28,
+      "extra": {
+       "e2e_latency_s": 0.59,
+       "prefill_tokens_per_s": 51.63853028798412,
+       "decode_tokens_per_s": 11.600928035741855,
+       "time_to_first_token_s": 0.5035,
+       "time_per_output_token_s": 0.0862000002861023
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "English → French (old)",
+   "runs": [
+    {
+     "T": 0,
+     "text": " Ma sœur âgée a acheté un beau camion bleu hier.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 18,
+      "prompt_tokens": 66,
+      "total_tokens": 84,
+      "extra": {
+       "e2e_latency_s": 3.085,
+       "prefill_tokens_per_s": 50.984936268829664,
+       "decode_tokens_per_s": 9.509425517301187,
+       "time_to_first_token_s": 1.2945,
+       "time_per_output_token_s": 0.10515882354624131
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "made-up language (old)",
+   "runs": [
+    {
+     "T": 0,
+     "text": " Nam sula pim kina tal.\n",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 106,
+      "total_tokens": 115,
+      "extra": {
+       "e2e_latency_s": 2.571,
+       "prefill_tokens_per_s": 59.86671185231523,
+       "decode_tokens_per_s": 10.003751409163515,
+       "time_to_first_token_s": 1.7705999999046325,
+       "time_per_output_token_s": 0.09996249997615815
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "syllogisms (old)",
+   "runs": [
+    {
+     "T": 0,
+     "text": " this teapot is made of plinth.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 91,
+      "total_tokens": 100,
+      "extra": {
+       "e2e_latency_s": 2.198,
+       "prefill_tokens_per_s": 65.56668349665806,
+       "decode_tokens_per_s": 9.87776269140396,
+       "time_to_first_token_s": 1.3878999996185302,
+       "time_per_output_token_s": 0.10123749995231629
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "glorb-color",
+   "runs": [
+    {
+     "T": 0,
+     "text": " black",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 48,
+      "total_tokens": 50,
+      "extra": {
+       "e2e_latency_s": 1.03,
+       "prefill_tokens_per_s": 50.526315789473685,
+       "decode_tokens_per_s": 12.562814085403057,
+       "time_to_first_token_s": 0.95,
+       "time_per_output_token_s": 0.07959999990463257
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "triples",
+   "runs": [
+    {
+     "T": 0,
+     "text": "vegetable:green",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 4,
+      "prompt_tokens": 37,
+      "total_tokens": 41,
+      "extra": {
+       "e2e_latency_s": 1.138,
+       "prefill_tokens_per_s": 43.043275947074136,
+       "decode_tokens_per_s": 10.795250104778917,
+       "time_to_first_token_s": 0.8595999999046325,
+       "time_per_output_token_s": 0.09263333320617677
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "who-to-call",
+   "runs": [
+    {
+     "T": 0,
+     "text": " mechanic",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 32,
+      "total_tokens": 34,
+      "extra": {
+       "e2e_latency_s": 0.587,
+       "prefill_tokens_per_s": 64.02561028074804,
+       "decode_tokens_per_s": 11.50747991242526,
+       "time_to_first_token_s": 0.4997999997138977,
+       "time_per_output_token_s": 0.08689999961853027
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "alice-infant",
+   "runs": [
+    {
+     "T": 0,
+     "text": " A pig.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 103,
+      "total_tokens": 106,
+      "extra": {
+       "e2e_latency_s": 1.887,
+       "prefill_tokens_per_s": 59.99883498074438,
+       "decode_tokens_per_s": 11.778563002081373,
+       "time_to_first_token_s": 1.7166999998092651,
+       "time_per_output_token_s": 0.08490000009536744
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hp-firebolt",
+   "runs": [
+    {
+     "T": 0,
+     "text": " Sirius Black.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 89,
+      "total_tokens": 92,
+      "extra": {
+       "e2e_latency_s": 1.53,
+       "prefill_tokens_per_s": 65.46042951973288,
+       "decode_tokens_per_s": 11.764705882352942,
+       "time_to_first_token_s": 1.3596000003814697,
+       "time_per_output_token_s": 0.08499999999999999
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "hp-whydoe",
+   "runs": [
+    {
+     "T": 0,
+     "text": " Snape was a Death Eater who was present at the murder of Lily and James Potter. He was also present at the murder of his own mother, Narcissa, by Lily. Snape was also present",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 40,
+      "prompt_tokens": 96,
+      "total_tokens": 136,
+      "extra": {
+       "e2e_latency_s": 5.583,
+       "prefill_tokens_per_s": 71.59904533587677,
+       "decode_tokens_per_s": 9.198330149089076,
+       "time_to_first_token_s": 1.3408000001907348,
+       "time_per_output_token_s": 0.10871538461782997
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "longer chain (Mia)",
+   "runs": [
+    {
+     "T": 0,
+     "text": " She has 7 × 6 = 42 dollars. She spent 15 dollars, so she has 42 - 15 = 27 dollars left. The answer is 27.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 38,
+      "prompt_tokens": 162,
+      "total_tokens": 200,
+      "extra": {
+       "e2e_latency_s": 6.734,
+       "prefill_tokens_per_s": 62.2741600653729,
+       "decode_tokens_per_s": 8.959488585188591,
+       "time_to_first_token_s": 2.6014000000953676,
+       "time_per_output_token_s": 0.11161351348258353
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "wallSeconds": 86.86,
+ "chrome": "Chrome/158.0.8127.107",
+ "gpu": {
+  "vendor": "apple",
+  "architecture": "metal-3",
+  "description": "",
+  "shaderF16": true,
+  "maxBufferSize": 4294967292,
+  "maxStorageBufferBindingSize": 4294967292
+ },
+ "machine": {
+  "platform": "darwin",
+  "arch": "arm64",
+  "cpus": "Apple M2",
+  "totalMemGB": 8,
+  "minFreeMemGB": 0.0613555908203125
+ }
+}

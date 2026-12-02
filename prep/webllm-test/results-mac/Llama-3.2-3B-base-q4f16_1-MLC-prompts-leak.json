@@ -1,0 +1,317 @@
+{
+ "model": "Llama-3.2-3B-base-q4f16_1-MLC",
+ "url": "https://huggingface.co/jpivarski/Llama-3.2-3B-base-q4f16_1-MLC",
+ "cachedBefore": true,
+ "loadSeconds": 3.21710000038147,
+ "results": [
+  {
+   "id": "leak: Write a short poem about the o",
+   "runs": [
+    {
+     "T": 0,
+     "text": " The poem should be about 10 lines long and should include the words \"ocean\" and \"waves.\" The poem should be written in the first person point of view and should use the present tense. The poem should be written in a way that makes the reader feel as if they are standing on the beach and looking out at the ocean. The poem should be written in a way that makes the reader feel as if they are standing on the beach and looking out at the ocean.\nThe poem should be written in a way that makes the reader feel",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 110,
+      "prompt_tokens": 9,
+      "total_tokens": 119,
+      "extra": {
+       "e2e_latency_s": 8.724,
+       "prefill_tokens_per_s": 13.778322110575637,
+       "decode_tokens_per_s": 13.537009439450445,
+       "time_to_first_token_s": 0.6531999998092651,
+       "time_per_output_token_s": 0.07387155962865284
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " The poem must be written in the form of a haiku. The poem must be written in the form of a haiku.",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 27,
+      "prompt_tokens": 9,
+      "total_tokens": 36,
+      "extra": {
+       "e2e_latency_s": 2.454,
+       "prefill_tokens_per_s": 24.875621877433254,
+       "decode_tokens_per_s": 12.436621063453464,
+       "time_to_first_token_s": 0.3618000001907349,
+       "time_per_output_token_s": 0.08040769232236421
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " The poem should be in the form of a \"haiku\" (three lines of 5, 7, 5 syllables).\nThe poem should be in the form of a \"haiku\" (three lines of 5, 7, 5 syllables).\nYou will write a poem about a person you admire. It should be in the form of a haiku (three lines of 5, 7, 5 syllables).\nYou will write a poem about a person you admire. It should be in the form of",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 110,
+      "prompt_tokens": 9,
+      "total_tokens": 119,
+      "extra": {
+       "e2e_latency_s": 9.75,
+       "prefill_tokens_per_s": 24.965325936199722,
+       "decode_tokens_per_s": 11.6234430956104,
+       "time_to_first_token_s": 0.3605,
+       "time_per_output_token_s": 0.08603302754393409
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " The poem should be in the form of a sonnet. Use sonnet form as a guide for this poem. Make sure to include the following elements in your poem: • The ocean as a place of refuge • The ocean as a place of adventure • The ocean as a place of mystery • The ocean as a place of beauty • The ocean as a place of danger • The ocean as a place of growth and change • The ocean as a place of discovery • The ocean as a place of healing • The ocean as a place of renewal 3",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 110,
+      "prompt_tokens": 9,
+      "total_tokens": 119,
+      "extra": {
+       "e2e_latency_s": 9.461,
+       "prefill_tokens_per_s": 23.948909012378493,
+       "decode_tokens_per_s": 12.013269707582387,
+       "time_to_first_token_s": 0.3757999997138977,
+       "time_per_output_token_s": 0.08324128437479701
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "leak: Explain photosynthesis to a te",
+   "runs": [
+    {
+     "T": 0,
+     "text": " What is it? How does it work? What does it do? What is the point of it? What is the point of life? What is the point of the universe? What is the point of everything? What is the point of anything? What is the point of anything? What is the point of anything? What is the point of anything? What is the point of anything? What is the point of anything? What is the point of anything? What is the point of anything? What is the point of anything? What is the point",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 110,
+      "prompt_tokens": 11,
+      "total_tokens": 121,
+      "extra": {
+       "e2e_latency_s": 9.512,
+       "prefill_tokens_per_s": 30.311380537639245,
+       "decode_tokens_per_s": 11.92664565726767,
+       "time_to_first_token_s": 0.36290000009536744,
+       "time_per_output_token_s": 0.08384587156663247
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " What is a plant cell? What is a chloroplast? What is a leaf? What is a stomata? What is a light dependent reaction? What is a light independent reaction? What do we call the process that captures energy from the sun? What do we call the process that uses that energy to make food? What do we call the process that moves water up the plant? What do we call the process that moves food up the plant? What do we call the process that moves minerals up the plant? What do we call the process that",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 110,
+      "prompt_tokens": 11,
+      "total_tokens": 121,
+      "extra": {
+       "e2e_latency_s": 9.577,
+       "prefill_tokens_per_s": 30.76923076923077,
+       "decode_tokens_per_s": 11.834705001222263,
+       "time_to_first_token_s": 0.3575,
+       "time_per_output_token_s": 0.08449724770467217
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " What is the first thing that comes to mind: the green leaves of a plant? The green pigment chlorophyll? The process of turning carbon dioxide and water into sugars? The process of turning carbon dioxide and water into oxygen? Or perhaps the fact that photosynthesis is the basis for all life on Earth?\nThis is a lot to ask of a ten-year-old. But this is the challenge that the U.S. Department of Energy’s (DOE) Joint Genome Institute (JGI) is taking up. The JGI is a DOE national",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 110,
+      "prompt_tokens": 11,
+      "total_tokens": 121,
+      "extra": {
+       "e2e_latency_s": 9.404,
+       "prefill_tokens_per_s": 30.269675280994107,
+       "decode_tokens_per_s": 12.072612890898943,
+       "time_to_first_token_s": 0.36340000009536744,
+       "time_per_output_token_s": 0.08283211008561864
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " What is it? What does it do? What happens if the energy from the sun is not available to do it?\nThe answer is that the process of photosynthesis is not just one thing. It is a series of things that occur in a particular order. It is a series of chemical reactions that are triggered by sunlight. It is a series of things that are triggered by the presence of water. It is a series of things that are triggered by the presence of carbon dioxide. It is a series of things that are triggered by the presence of chlor",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 110,
+      "prompt_tokens": 11,
+      "total_tokens": 121,
+      "extra": {
+       "e2e_latency_s": 9.37,
+       "prefill_tokens_per_s": 30.470914127423825,
+       "decode_tokens_per_s": 12.11218774963715,
+       "time_to_first_token_s": 0.361,
+       "time_per_output_token_s": 0.08256146789253307
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "leak: Give me three tips for studyin",
+   "runs": [
+    {
+     "T": 0,
+     "text": " I’ll give you three tips for studying for an exam. I’ll give you three tips for studying for an exam. I’ll give you three tips for studying for an exam. I’ll give you three tips for studying for an exam. I’ll give you three tips for studying for an exam. I’ll give you three tips for studying for an exam. I’ll give you three tips for studying for an exam. I’ll give you three tips for studying for an exam. I’ll give you three tips for studying for an exam. I’ll",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 110,
+      "prompt_tokens": 11,
+      "total_tokens": 121,
+      "extra": {
+       "e2e_latency_s": 9.407,
+       "prefill_tokens_per_s": 30.395136770105815,
+       "decode_tokens_per_s": 12.063260183141784,
+       "time_to_first_token_s": 0.36190000009536744,
+       "time_per_output_token_s": 0.08289633024723153
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " I’ll give you two.\nThe first is to start preparing early. The second is to get a good night’s sleep. The third is to take the test when you’re well rested.\nWriting and studying are two of the most important skills that you can develop as a student. They are also two of the most difficult skills to learn. Writing is the art of communicating ideas through the written word. It requires creativity, clarity, and precision. It is also a learned skill. The more you write, the better you will become at it. Similarly",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 110,
+      "prompt_tokens": 11,
+      "total_tokens": 121,
+      "extra": {
+       "e2e_latency_s": 9.288,
+       "prefill_tokens_per_s": 30.236393646648438,
+       "decode_tokens_per_s": 12.227544506878589,
+       "time_to_first_token_s": 0.3637999997138977,
+       "time_per_output_token_s": 0.0817825688090893
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " I’ll give you two. The first is what I call the “Three R’s”: Read, Reflect and Review. The second is to remember that you are not going to be able to do all of the reading you want to do. You can’t read the entire textbook in a week. You can’t read the entire textbook in a month. You can’t read the entire textbook in a year. So, you have to prioritize what you want to read and what you want to do. What are you going to do with the information you read",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 110,
+      "prompt_tokens": 11,
+      "total_tokens": 121,
+      "extra": {
+       "e2e_latency_s": 9.578,
+       "prefill_tokens_per_s": 30.691964318381853,
+       "decode_tokens_per_s": 11.83406255914784,
+       "time_to_first_token_s": 0.35839999961853025,
+       "time_per_output_token_s": 0.08450183485188614
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": " I’ll give you five. But first, let me tell you that I’m not a fan of quizzes. I just don’t like them. They’re often used as a way to help students review for an exam. They’re usually multiple choice and they’re usually very short. I don’t like them. But I do like the idea of using them as a way to help students learn. In this post I’m going to share with you a few of my favorite tips for studying for an exam. I hope you find them useful.\nNot everyone",
+     "finish": "length",
+     "usage": {
+      "completion_tokens": 110,
+      "prompt_tokens": 11,
+      "total_tokens": 121,
+      "extra": {
+       "e2e_latency_s": 9.745,
+       "prefill_tokens_per_s": 29.388191275433204,
+       "decode_tokens_per_s": 11.643433210489773,
+       "time_to_first_token_s": 0.37430000019073484,
+       "time_per_output_token_s": 0.08588532110091743
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "leak: Translate 'Where is the librar",
+   "runs": [
+    {
+     "T": 0,
+     "text": "",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 1,
+      "prompt_tokens": 11,
+      "total_tokens": 12,
+      "extra": {
+       "e2e_latency_s": 0.368,
+       "prefill_tokens_per_s": 29.97275204359673,
+       "decode_tokens_per_s": 0,
+       "time_to_first_token_s": 0.367,
+       "time_per_output_token_s": 0
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": "",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 1,
+      "prompt_tokens": 11,
+      "total_tokens": 12,
+      "extra": {
+       "e2e_latency_s": 0.317,
+       "prefill_tokens_per_s": 34.689372395985664,
+       "decode_tokens_per_s": 0,
+       "time_to_first_token_s": 0.31710000038146974,
+       "time_per_output_token_s": 0
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": "",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 1,
+      "prompt_tokens": 11,
+      "total_tokens": 12,
+      "extra": {
+       "e2e_latency_s": 0.303,
+       "prefill_tokens_per_s": 36.303630363036305,
+       "decode_tokens_per_s": 0,
+       "time_to_first_token_s": 0.303,
+       "time_per_output_token_s": 0
+      }
+     }
+    },
+    {
+     "T": 0.5,
+     "text": "",
+     "finish": "stop",
+     "usage": {
+      "completion_tokens": 1,
+      "prompt_tokens": 11,
+      "total_tokens": 12,
+      "extra": {
+       "e2e_latency_s": 0.298,
+       "prefill_tokens_per_s": 36.98722258396982,
+       "decode_tokens_per_s": 0,
+       "time_to_first_token_s": 0.29740000009536743,
+       "time_per_output_token_s": 0
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "wallSeconds": 110.897,
+ "chrome": "Chrome/158.0.8127.107",
+ "gpu": {
+  "vendor": "apple",
+  "architecture": "metal-3",
+  "description": "",
+  "shaderF16": true,
+  "maxBufferSize": 4294967292,
+  "maxStorageBufferBindingSize": 4294967292
+ },
+ "machine": {
+  "platform": "darwin",
+  "arch": "arm64",
+  "cpus": "Apple M2",
+  "totalMemGB": 8,
+  "minFreeMemGB": 0.05517578125
+ }
+}
