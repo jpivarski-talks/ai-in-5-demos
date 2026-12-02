@@ -63,6 +63,17 @@ To retrain, put the data in `training/data/` and run the script with Python ≥ 
 
 ## Demo 5's base model
 
+**The model now runs in the browser.** Demo 5 runs **Llama-3.2-3B base** in the browser with [WebLLM](https://github.com/mlc-ai/web-llm) 0.2.89, vendored in `lib/web-llm/` along with WebLLM's prebuilt GPU libraries for Llama-3.2-3B-Instruct, which have the same architecture as the base model. No server is needed.
+
+- **The weights:** `training/convert_to_webllm.py` converted them, and they're hosted at [jpivarski/Llama-3.2-3B-base-q4f16_1-MLC](https://huggingface.co/jpivarski/Llama-3.2-3B-base-q4f16_1-MLC) for browsers with WebGPU's 16-bit floats (`shader-f16`) and at [jpivarski/Llama-3.2-3B-base-q4f32_1-MLC](https://huggingface.co/jpivarski/Llama-3.2-3B-base-q4f32_1-MLC) otherwise.
+- **Download:** 1.7 GB the first time; the browser keeps it after that.
+- **Loading during the talk:** `index.html` loads `common/llm-host.js`, which starts the download and GPU setup in a worker (`common/llm-worker.js`) a second after the deck opens. The few-shot slide's iframe borrows that engine, so it's ready long before the slide. Hold R to see its status ("language model: loading 37%" or "ready") next to the window size. On its own, `demo5-few-shot/1-complete.html` loads the model itself.
+- **The start-of-text token:** WebLLM's raw completions leave it out, so the page adds `<|begin_of_text|>` in front of the text box's contents before sending them; the text box itself is unchanged.
+- **Settings:** the ⚙ dialog's endpoint field is blank by default, meaning the model runs in the browser. Set it to an OpenAI-compatible server (e.g. `./serve-llm.sh`, below) to use that instead.
+- **Tests:** `prep/webllm-candidates.md` compares small base models; `prep/webllm-test/` has the test kit and results.
+
+The rest of this section describes the earlier llama-server setup, which still works through ⚙.
+
 `./serve-llm.sh` now starts **Llama-2-13B** base by default (TheBloke's Q4_K_M GGUF, about 9 GB of memory): its training data is from before ChatGPT, so its completions show no chatbot habits. The presets (few-shot, cloze, verbatim, ingredients, category, emotion, letter count) were chosen from `prep/few-shot-candidates.md`, which has the tests behind them. The rest of this section describes the earlier Qwen3-8B setup and its presets.
 
 OpenRouter currently lists no base (pre-trained only) model with a live provider. Instead, the page talks to any OpenAI-compatible `/v1/completions` endpoint, by default llama.cpp on the presenting laptop:
@@ -85,4 +96,5 @@ Use Chrome. A page served from GitHub Pages (https) may call `http://localhost:8
 - Demo 2 image: Preston Foster in *Kansas City Confidential* (1952), public domain, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Preston_Foster_in_Kansas_City_Confidential.jpg). Cropped, greyscale, 128×128.
 - Demo 4 training data: [Tatoeba](https://tatoeba.org) sentence pairs via [manythings.org/anki](https://www.manythings.org/anki/), CC-BY 2.0 (France). The word vectors are [GloVe](https://nlp.stanford.edu/projects/glove/) (Pennington, Socher & Manning 2014), Public Domain Dedication and License.
 - Demo 3.3 follows [this notebook](https://gist.github.com/jpivarski/f99371614ecaa48ace90a6025d430247), adapted from [Atcold/pytorch-Deep-Learning](https://github.com/Atcold/pytorch-Deep-Learning). The colors follow the [TensorFlow Playground](https://playground.tensorflow.org).
-- Demo 5 models: [Llama 3.1 8B](https://huggingface.co/meta-llama/Llama-3.1-8B) base model (Llama 3.1 Community License) and [Qwen3](https://huggingface.co/Qwen/Qwen3-8B-Base) base models (Apache 2.0), GGUF conversions by [mradermacher](https://huggingface.co/mradermacher).
+- Demo 5 in the browser: **Built with Llama.** [Llama 3.2](https://huggingface.co/meta-llama/Llama-3.2-3B) is licensed under the Llama 3.2 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved; see the license and Acceptable Use Policy in the [converted model's repository](https://huggingface.co/jpivarski/Llama-3.2-3B-base-q4f16_1-MLC). [WebLLM](https://github.com/mlc-ai/web-llm) is Apache 2.0 (`lib/web-llm/LICENSE`).
+- Demo 5 models with llama-server: [Llama 3.1 8B](https://huggingface.co/meta-llama/Llama-3.1-8B) base model (Llama 3.1 Community License) and [Qwen3](https://huggingface.co/Qwen/Qwen3-8B-Base) base models (Apache 2.0), GGUF conversions by [mradermacher](https://huggingface.co/mradermacher).

@@ -770,6 +770,8 @@ Apple beguiles cursed, dwarfs enchant fair girl, huntsman intervenes; jealous ki
 <!-- one copy of TensorFlow.js, shared by the demos that use it (see common/tf-host.js) -->
 <script src="lib/tf.min.js"></script>
 <script src="common/tf-host.js"></script>
+<!-- the few-shot demo's language model, loaded in the background from the start (see common/llm-host.js) -->
+<script type="module" src="common/llm-host.js"></script>
 <!-- the 2D and rotatable 3D scatter plots on the "Data as points in space" slide -->
 <script src="img/seawater_plots.js"></script>
 <script>
@@ -836,7 +838,9 @@ function showAspectFrame(on) {
   Object.assign(aspectFrame.style, { left: r.left + "px", top: r.top + "px", width: r.width + "px", height: r.height + "px" });
   const tall = Math.round(wh - ww * 9 / 16), wide = Math.round(ww - wh * 16 / 9);
   const fix = tall > 0 ? `${tall} px too tall` : wide > 0 ? `${wide} px too wide` : "16:9 exactly";
-  aspectFrame.firstChild.textContent = `window ${ww} × ${wh}: ${fix}`;
+  // and whether the few-shot demo's language model has loaded yet
+  const llm = window.LLMHost ? ` · language model: ${window.LLMHost.status}` : "";
+  aspectFrame.firstChild.textContent = `window ${ww} × ${wh}: ${fix}${llm}`;
 }
 const isTyping = (t) => t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable);
 const isR = (e) => e.key.toLowerCase() === "r" && !e.ctrlKey && !e.metaKey && !e.altKey;
