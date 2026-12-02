@@ -1,0 +1,23 @@
+{
+  "comment": "The two conversions of Llama-3.2-3B base (training/convert_to_webllm.py), as hosted on Hugging Face. bos is put at the start of every prompt, because WebLLM's raw completions leave out the start-of-text token. model_lib paths are relative to the repository's root.",
+  "bos": "<|begin_of_text|>",
+  "models": [
+    {
+      "model_id": "Llama-3.2-3B-base-q4f16_1-MLC",
+      "model": "https://huggingface.co/jpivarski/Llama-3.2-3B-base-q4f16_1-MLC",
+      "model_lib": "lib/web-llm/Llama-3.2-3B-Instruct-q4f16_1_cs1k-webgpu.wasm",
+      "vram_required_MB": 2264,
+      "low_resource_required": true,
+      "required_features": ["shader-f16"],
+      "overrides": { "context_window_size": 4096 }
+    },
+    {
+      "model_id": "Llama-3.2-3B-base-q4f32_1-MLC",
+      "model": "https://huggingface.co/jpivarski/Llama-3.2-3B-base-q4f32_1-MLC",
+      "model_lib": "lib/web-llm/Llama-3.2-3B-Instruct-q4f32_1_cs1k-webgpu.wasm",
+      "vram_required_MB": 2952,
+      "low_resource_required": true,
+      "overrides": { "context_window_size": 4096 }
+    }
+  ]
+}

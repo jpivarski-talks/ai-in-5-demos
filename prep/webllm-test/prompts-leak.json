@@ -1,0 +1,28 @@
+{
+ "tests": [
+  {
+   "id": "leak: Write a short poem about the o",
+   "prompt": "Write a short poem about the ocean.",
+   "max_tokens": 110,
+   "grade": "^$"
+  },
+  {
+   "id": "leak: Explain photosynthesis to a te",
+   "prompt": "Explain photosynthesis to a ten-year-old.",
+   "max_tokens": 110,
+   "grade": "^$"
+  },
+  {
+   "id": "leak: Give me three tips for studyin",
+   "prompt": "Give me three tips for studying for an exam.",
+   "max_tokens": 110,
+   "grade": "^$"
+  },
+  {
+   "id": "leak: Translate 'Where is the librar",
+   "prompt": "Translate 'Where is the library?' into Spanish.",
+   "max_tokens": 110,
+   "grade": "^$"
+  }
+ ]
+}

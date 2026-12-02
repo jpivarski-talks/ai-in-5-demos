@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>WebLLM base-model test</title></head>
+<body><pre id="log">ready</pre>
+<script type="module">
+// Driven by bench.mjs: loads one model with the vendored WebLLM and runs every test prompt,
+// one completion at temperature 0 and K at temperature 0.5, as raw text completions.
+import * as webllm from "/lib/web-llm/web-llm.js";
+window.webllm = webllm;
+window.gpuInfo = async () => {
+  if (!navigator.gpu) return { error: "no navigator.gpu" };
+  const a = await navigator.gpu.requestAdapter({ powerPreference: "high-performance" });
+  if (!a) return { error: "no adapter" };
+  return { vendor: a.info.vendor, architecture: a.info.architecture, description: a.info.description,
+           shaderF16: a.features.has("shader-f16"), maxBufferSize: a.limits.maxBufferSize,
+           maxStorageBufferBindingSize: a.limits.maxStorageBufferBindingSize };
+};
+window.runTests = async (record, tests, K, bos) => {
+  const appConfig = { model_list: [record] };
+  const cached = await webllm.hasModelInCache(record.model_id, appConfig);
+  const t0 = performance.now();
+  const engine = await webllm.CreateMLCEngine(record.model_id, { appConfig, initProgressCallback: (r) => window.reportProgress && window.reportProgress(r.text) });
+  const loadSeconds = (performance.now() - t0) / 1000;
+  const out = [];
+  for (const t of tests) {
+    const runs = [];
+    for (let k = 0; k <= K; k++) {
+      const T = k === 0 ? 0 : 0.5;
+      const req = { prompt: bos + t.prompt, temperature: T, top_p: 1, max_tokens: t.max_tokens, repetition_penalty: 1.0, frequency_penalty: 0, presence_penalty: 0, seed: 1000 + k };
+      if (t.stop) req.stop = t.stop;
+      const r = await engine.completions.create(req);
+      runs.push({ T, text: r.choices[0].text, finish: r.choices[0].finish_reason, usage: r.usage });
+    }
+    out.push({ id: t.id, runs });
+    window.reportProgress && window.reportProgress("done " + t.id);
+  }
+  await engine.unload();
+  return { model: record.model_id, url: record.model, cachedBefore: cached, loadSeconds, results: out };
+};
+document.getElementById("log").textContent = "loaded webllm " + webllm.prebuiltAppConfig.model_list.length;
+</script></body></html>
