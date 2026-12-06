@@ -28,7 +28,7 @@ On the whole family of 32 noun pairs (16 masculine-animal/feminine-path, 16 the 
 | **H** | describable truthfully in one sentence | "How much the model looked at each English word while writing each French word: directly, or through a French word it had already written." Section 2 shows that the path drawn is the one the model uses | ✓ |
 | **B** | ≤ ~300 MB (1 GB ceiling); ~2 s per 12-word sentence | **343 MB** download (Jim allowed up to 1 GB), cached by the browser. **0.5–0.6 s** per sentence (median 0.57 s, max 0.70 s; 12+ words: 0.60 s), the same with Demo 5's Llama loaded | ✓ (over the 300 MB target) |
 
-Memory is the cost to watch: the translator adds about **0.7–0.9 GB** to the browser's memory (resident set: 1.08 GB for an empty page, 2.0 GB with the model loaded, 1.8 GB after garbage collection). In the deck, with Llama-3.2-3B ready on WebGPU as well, the test browser peaked at 3.55 GB. On the 8 GB MacBook, where memory was already tight with Llama alone, **this needs a test before the talk**.
+Memory is the cost to watch: the translator adds about **0.7–0.9 GB** to the browser's memory (resident set: 1.08 GB for an empty page, 2.0 GB with the model loaded, 1.8 GB after garbage collection). In the deck, with Llama-3.2-3B ready on WebGPU as well, the test browser peaked at 3.55 GB. **Tested by Jim on the 13-inch M2 MacBook Pro (2022, 8 GB) with both models loaded: no memory spike and no slow-down**, so it should be fine on the presenting Mac, which is newer.
 
 ## 1. Which models write the right pronoun
 
@@ -115,7 +115,8 @@ Other twins for sentence 5, keeping its gender order (pronoun row with *too tire
 
 1. **What the talk can say.** The model was not taught this pattern: these are the original OPUS-MT weights, trained on general parallel text. But it only gets this kind of sentence right (not "passed … fast/slow" or "ran away … afraid/dangerous"). The honest summary: "it learned that animals get tired and roads get closed, and when it writes the pronoun, it looks back at the French noun that the pronoun refers to." Keep the demo sentence's gender order (section 3.1).
 2. **Example 2** misses R by 0.01 (*voiture* ← car 0.49, red 0.4). Lower the threshold, accept it, or switch to the hand-picked heads.
-3. **Memory** with Llama in the same deck on the 8 GB Mac: about +0.7–0.9 GB. Removing the embedding table's three copies (encoder input, decoder input, output layer, all tied) would save about 108 MB of download and about 200 MB of memory, at the cost of hand-editing the ONNX graphs.
+3. **Memory:** settled. The 8 GB M2 runs both models smoothly. If it's ever needed: removing the embedding table's three copies (encoder input, decoder input, output layer, all tied) would save about 108 MB of download and about 200 MB of memory, at the cost of hand-editing the ONNX graphs.
+5. **Type "did not", not "didn't".** With "didn't", the "closed" twin comes out *il* (wrong), on the Mac and on Linux alike. Across the family, "didn't" drops the score from 29 to 24 pairs with both twins right. The pronoun's row still points at *road* (0.39) in that case: the drawn head says road, and the other gender head wins. After pulling new versions of the repository, do one hard reload (⌘⇧R): a stale cached copy of WebLLM once stopped Demo 5 from loading on the Mac.
 4. **The talk's narration of example 4** changes slightly: the new model writes *ne* while looking at *not* 0.57 and *eat* 0.3, and *pas* at *not* 0.5 and *cheese* 0.3.
 
 ## Reproducing
