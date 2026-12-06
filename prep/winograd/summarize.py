@@ -17,7 +17,7 @@ def summarize(path):
     import score
     importlib.reload(score)
     tr = json.load(open(path))
-    its = score.items()
+    its = [it for it in score.items() if it["id"] in tr]   # older runs may lack patterns added later
     J = {it["id"]: score.judge(it, tr[it["id"]]) for it in its}
     pairs = collections.defaultdict(dict)
     split = {}
@@ -44,11 +44,11 @@ if __name__ == "__main__":
         setname, by, P = summarize(f)
         rows[setname].append((os.path.basename(f), by, P))
     for setname, rs in rows.items():
-        schemas = list(rs[0][1])
+        schemas = list(dict.fromkeys(k for r in rs for k in r[1]))
         print(f"\n### {setname}\n")
         print("| run | " + " | ".join(schemas) + " | all | " + ("P (held out) |" if setname == "testset3" else ""))
         print("|---" * (len(schemas) + 2 + (setname == "testset3")) + "|")
         for name, by, P in rs:
             tot = [sum(v[i] for v in by.values()) for i in range(4)]
-            cells = [f"{by[s][0]}/{by[s][1]}" + (f" ({by[s][2]})" if by[s][2] else "") for s in schemas]
+            cells = [(f"{by[s][0]}/{by[s][1]}" + (f" ({by[s][2]})" if by[s][2] else "")) if s in by else "–" for s in schemas]
             print(f"| {name.replace('.json', '')} | " + " | ".join(cells) + f" | {tot[0]}/{tot[3]} |" + (f" {P[0]}/{P[1]} |" if setname == "testset3" else ""))

@@ -23,16 +23,16 @@ def main():
     pairs = collections.defaultdict(dict)
     for it in its: pairs[(it["schema"], it["A"], it["B"], it["split"])][it["ref"]] = J[it["id"]]["status"]
     print("P (both twins right) by pattern and split:")
-    for schema in ("pass", "flee", "cross"):
+    for schema in ("pass", "flee", "cross", "close"):
         for split in ("dev", "test"):
             ps = [v for k, v in pairs.items() if k[0] == schema and k[3] == split]
             print(f"   {schema:5s} {split:4s}: {sum(v['A'] == 'right' and v['B'] == 'right' for v in ps)}/{len(ps)}")
-    # L on the cross pattern
-    for split in ("dev", "test"):
+    # L on the cross and close patterns
+    for schema, split in [(sc, sp) for sc in ("cross", "close") for sp in ("dev", "test")]:
         ok = n = sw = swn = 0
         tw = collections.defaultdict(dict)
         for it in its:
-            if it["schema"] != "cross" or it["split"] != split: continue
+            if it["schema"] != schema or it["split"] != split: continue
             r = res[it["en"]]
             en, fr = [w.lower() for w in r["en"]], [w.lower() for w in r["fr"]]
             p = [k for k, w in enumerate(fr) if w in ("il", "elle")]
@@ -44,7 +44,7 @@ def main():
             tw[(it["A"], it["B"])][it["ref"]] = row[en.index(it["A"])] > row[en.index(it["B"])]
         for t in tw.values():
             if len(t) == 2: swn += 1; sw += t["A"] and not t["B"]
-        print(f"L ({split}): pronoun row, referent >= 0.3 and >= 2x the other noun: {ok}/{n}; brighter noun switches between twins: {sw}/{swn}")
+        print(f"L ({schema}, {split}): pronoun row, referent >= 0.3 and >= 2x the other noun: {ok}/{n}; brighter noun switches between twins: {sw}/{swn}")
     # R
     ex = ["She buys a new car.", "She buys a red car.", "He is in the kitchen.", "I do not eat cheese."]
     for k, s in enumerate(ex):

@@ -4,14 +4,16 @@ This is the report on the work planned in `prep/long-distance-gender-plan.md`. E
 
 ## Outcome
 
-Demo 4.2 now runs **OPUS-MT tc-big en→fr** (Helsinki-NLP, 233M parameters, CC-BY 4.0), quantized to 8 bits and exported to ONNX with its attention weights as outputs. **ONNX Runtime Web** runs it in the browser (WASM, single-threaded). The fifth example is Google's 2017 sentence, with nouns whose articles are visible:
+Demo 4.2 now runs **OPUS-MT tc-big en→fr** (Helsinki-NLP, 233M parameters, CC-BY 4.0), quantized to 8 bits and exported to ONNX with its attention weights as outputs. **ONNX Runtime Web** runs it in the browser (WASM, single-threaded). The fifth example is Google's 2017 sentence, with nouns whose articles are visible. Jim's choice of cue words makes each one fit only one noun: an animal can't be closed, and a road can't be tired. Google's "wide" can describe the horse too (it doesn't fit), so that version was dropped.
 
 | English | French (browser) | the pronoun's row |
 |---|---|---|
-| The horse did not cross the road because it was too **tired**. | Le cheval ne traversa pas la route parce qu'**il** était trop fatigué. | **horse 0.6** |
-| The horse did not cross the road because it was too **wide**. | Le cheval ne traversa pas la route parce qu'**elle** était trop large. | **road 0.5** |
+| The horse did not cross the road because it was too **tired**. | Le cheval ne traversa pas la route parce qu'**il** était trop fatigué. | **horse 0.60**, road 0.06 |
+| The horse did not cross the road because it was **closed**. | Le cheval ne traversa pas la route parce qu'**elle** était **fermée**. | **road 0.48**, horse 0.17 |
 
-The twins differ only in the pronoun and the adjective. The pronoun's brightest English cell moves from *horse* to *road* when one word changes (screenshots: `prep/translation-test/example-5.png`, `example-6.png`). On the whole family of 32 noun pairs (16 masculine-animal/feminine-path pairs and 16 the other way around), the browser gets both twins right on 31, and on 25 of the 26 pairs held out from every choice. The drawing passes criterion L on 49 of 52 held-out sentences.
+The twins differ only in the pronoun and the adjective, and the adjective agrees too (*fermée*). The pronoun's brightest English cell moves from *horse* to *road* (screenshots: `prep/translation-test/example-5.png`, `example-6.png`). The original GRU fails this pair: it writes "…car c'était fermé", with no pronoun, and even when it writes the right pronoun, its pronoun row is on *it* (0.67) and about 0 on both nouns (`prep/winograd/results/gru-tired-closed.json`: both twins right on 7 of 32 pairs, the row on the referent in 0 of 50 sentences).
+
+On the whole family of 32 noun pairs (16 masculine-animal/feminine-path, 16 the other way around), the browser gets both twins right on 28. **The drawing is reliable in the gender order of the demo sentence (masculine animal, feminine path), but not in the other order** (section 3.1).
 
 **Jim's original sentence ("The rabbit passed the turtle because it is fast/slow") is not achievable with any model that fits in a browser.** No dedicated translation model got that pattern right. The best of all the models was MADLAD-400 3B, with 8 of 28 pairs. With beam search, Llama-3.2-3B got 13 of 28. Section 1 has the full table.
 
@@ -19,8 +21,8 @@ The twins differ only in the pronoun and the adjective. The pronoun's brightest 
 
 | | target | result (measured in the browser) | |
 |---|---|---|---|
-| **P** | ≥ 90% of twin pairs right, nouns not used for tuning | "cross" pattern: 25/26 held-out pairs (96%), 31/32 overall | ✓ |
-| **L** | pronoun row: referent ≥ 0.3 and ≥ 2× the other noun in ≥ 80%; brighter noun switches in ≥ 80% of twins | 49/52 (94%) and 25/26 (96%) on held-out pairs; dev 11/12 and 6/6 | ✓ |
+| **P** | ≥ 90% of twin pairs right, nouns not used for tuning | tired/closed: **23/26 held-out pairs (88%)**, 28/32 overall (float32: 29/32). tired/wide: 25/26 | ✗ by one pair |
+| **L** | pronoun row: referent ≥ 0.3 and ≥ 2× the other noun in ≥ 80%; brighter noun switches in ≥ 80% of twins | tired/closed, masculine animal / feminine path (as in horse/road): **27/32 (84%), switches 16/16**; feminine animal / masculine path: 16/32, switches 5/16. Overall on held-out pairs: 35/52 (67%), 18/26. (tired/wide: 49/52, 25/26) | ✓ for the demo's order, ✗ overall |
 | **R** | examples 1–4 translate correctly and keep their features | all four translations identical to the GRU's. Example 1 ✓; example 3 ✓ (*la* ← kitchen 0.22); example 4 ✓ (*ne* ← not 0.57, *pas* ← not 0.51). **Example 2: *voiture*'s largest cell is *car*, but at 0.49, not ≥ 0.5** (red 0.4). *rouge* ← red 0.8, so the matrix is still visibly not diagonal | ✗ by 0.01 |
 | **U** | one rule, fixed globally, chosen on dev, checked on held-out | one rule (below). Heads chosen on 20 hand-aligned dev sentences and 6 dev twin pairs, none of them examples 1–5 | ✓ |
 | **H** | describable truthfully in one sentence | "How much the model looked at each English word while writing each French word: directly, or through a French word it had already written." Section 2 shows that the path drawn is the one the model uses | ✓ |
@@ -38,6 +40,8 @@ Memory is the cost to watch: the translator adds about **0.7–0.9 GB** to the b
 | **OPUS-MT tc-big en-fr, b1** | **233M** | 1/28 | 0/28 | **30/32 (25/26)** |
 | OPUS-MT tc-big en-fr, b5 | | 0/28 | 0/28 | 29/32 |
 | OPUS-MT tc-big, **int8 ONNX, in the browser** | 343 MB | 4/28 | 0/28 | **31/32 (25/26)** |
+
+Added later, the pattern used in the demo, "…because it was {too tired | closed}" (both twins right, out of 32; held-out pairs in parentheses): OPUS-MT en-fr 19 (15/26), **tc-big 29 (24/26), and 28 (23/26) in the browser**, T5-base 26 (21/26), NLLB-600M 31 (25/26). The original GRU gets 7.
 | T5-small, b1 | 60M | 0/28 | 5/28 | 4/32 |
 | T5-base, b1 | 223M | 10/28 | 15/28 | 25/32 (20/26) |
 | T5-large, b1 | 738M | 4/28 | 18/28 | 25/32 |
@@ -76,6 +80,11 @@ So the gender is read from the French side. Two decoder self-attention heads at 
 
 ## 3. The drawing
 
+### 3.1 "closed" with a feminine animal
+
+In "La vache n'a pas traversé le canal parce qu'**il** était fermé", the pronoun is right (15 of 16 such pairs), but the drawing doesn't point at *canal*. The model still reads the gender from the noun: in this order too, blocking only the referent noun in heads (4,4) and (5,13) at the pronoun step drops it to 10 of 32 (`causal.py --schema close --order fm`), and in the horse/road order to 14 of 32. But here the drawn head (5,13) is undecided (0.39 to the referent against 0.38 to the other noun), while head (4,4) carries the choice (0.56 against 0.31). With the masculine-animal/feminine-path order of the demo sentence, head (5,13) is clear (0.61 against 0.18). Drawing head (4,4) too would show this case, but it breaks examples 1, 2 and 4 (below), so the rule was kept. **So the twins shown in the talk should keep that order: a masculine animal and a feminine path** (cheval/route, chat/rue, lapin/rivière, renard/route, loup/rivière).
+
+
 Each row of the matrix is a French word, and each column an English word. `explore.py` and `align.py` scored the candidate rules. One rule applies to every sentence:
 
 - **X** = the cross-attention of decoder layer 4, heads 10, 8 and 0, averaged, at the step that writes each French word. English subword pieces are summed into words, and `</s>` is dropped, with each row renormalized. These are the layer-4 heads whose argmax alignment accuracy is ≥ 0.85 on 20 hand-aligned dev sentences, a threshold rule rather than hand-picked heads.
@@ -91,7 +100,7 @@ What was tried and rejected, on the dev pairs:
 
 Example 2's *voiture* row splits between *red* and *car* in every principled choice of aligner heads. Only hand-picked combinations, such as heads (4,10), (4,0) and (4,2), push *car* over 0.5, and those were selected by looking at example 2 itself. Section 3.3's rule was kept instead: the miss is 0.01, and the rule is a constant (`RULE` in `demo4-attention/transformer-mt.js`) if Jim prefers otherwise.
 
-Twin pairs that also work well as sentence 5 (the pronoun row's two largest cells, in the browser): *horse/road* (horse 0.60 against it 0.18; road 0.51 against it 0.24), *cat/street* (cat 0.59; street 0.52), *rabbit/river* (rabbit 0.61; river 0.46), *fox/road* (fox 0.43; road 0.56), *wolf/river* (wolf 0.47; river 0.45). **Avoid *dog/street*.** "…because it was too wide" is right in the browser (*elle*, street 0.50), but it comes out *il* in float32 and in native int8, so it's on a knife edge.
+Other twins for sentence 5, keeping its gender order (pronoun row with *too tired* / *closed*, in Python): *fox/road* (fox 0.42 / road 0.61), *rabbit/river* (rabbit 0.60 / river 0.53), *wolf/river* (wolf 0.45 / river 0.52). **Avoid *dog/street* and *cat/street*:** with "closed", the model writes *il* (wrong). Road-only cues that were tried, with "too tired" as the twin (both twins right out of 32, native int8): closed 29, too rocky 26, too steep 25, under construction 25, too slippery 24, too crowded 24, too muddy 23, bumpy 20, too bumpy 18, too busy 17.
 
 ## 4. In the browser
 
@@ -104,7 +113,7 @@ Twin pairs that also work well as sentence 5 (the pronoun row's two largest cell
 
 ## 5. Open points for Jim
 
-1. **What the talk can say.** The model was not taught this pattern: these are the original OPUS-MT weights, trained on general parallel text. But it only gets this kind of sentence right (crossing: tired against wide). It doesn't get yours (passing: fast against slow) or "ran away" (afraid against dangerous). The honest summary: "it learned that tired belongs to animals and wide to roads, and when it writes the pronoun, it looks back at the French noun that the pronoun refers to."
+1. **What the talk can say.** The model was not taught this pattern: these are the original OPUS-MT weights, trained on general parallel text. But it only gets this kind of sentence right (not "passed … fast/slow" or "ran away … afraid/dangerous"). The honest summary: "it learned that animals get tired and roads get closed, and when it writes the pronoun, it looks back at the French noun that the pronoun refers to." Keep the demo sentence's gender order (section 3.1).
 2. **Example 2** misses R by 0.01 (*voiture* ← car 0.49, red 0.4). Lower the threshold, accept it, or switch to the hand-picked heads.
 3. **Memory** with Llama in the same deck on the 8 GB Mac: about +0.7–0.9 GB. Removing the embedding table's three copies (encoder input, decoder input, output layer, all tied) would save about 108 MB of download and about 200 MB of memory, at the cost of hand-editing the ONNX graphs.
 4. **The talk's narration of example 4** changes slightly: the new model writes *ne* while looking at *not* 0.57 and *eat* 0.3, and *pas* at *not* 0.5 and *cheese* 0.3.

@@ -26,6 +26,7 @@ def main():
     ap.add_argument("model")
     ap.add_argument("--schema", default="cross")
     ap.add_argument("--split", default="all")
+    ap.add_argument("--order", default="all", help="mf (masculine first noun) or fm, for patterns with fixed roles")
     a = ap.parse_args()
     m = L.Model(a.model)
     L.install_ablation(m.model)
@@ -34,6 +35,8 @@ def main():
     ELLE = [vocab[p] for p in ("elle", "▁elle") if p in vocab]
     its = [it for it in testset3.items() if it["schema"] == a.schema and (a.split == "all" or it["split"] == a.split)]
     N = testset3.N
+    g1 = lambda n: next(iter(N[n].values()))
+    if a.order != "all": its = [it for it in its if g1(it["A"]) + g1(it["B"]) == a.order]
     tally = collections.defaultdict(lambda: [0, 0, []])
     att = collections.defaultdict(lambda: [0.0, 0.0, 0, 0])
     for it in its:
@@ -89,7 +92,7 @@ def main():
             L.ABLATE[:] = []
             t = tally[name]
             t[0] += (np.sign(d) == want); t[1] += 1; t[2].append(d * want)
-    print(f"{a.model}, schema {a.schema}, split {a.split}: pronoun step, d = logit(il) - logit(elle), signed so + = right")
+    print(f"{a.model}, schema {a.schema}, split {a.split}, order {a.order}: pronoun step, d = logit(il) - logit(elle), signed so + = right")
     print(f"| blocked at the pronoun step (all layers) | right | mean signed d |\n|---|---|---|")
     for name, (ok, n, ds) in tally.items():
         print(f"| {name} | {ok}/{n} | {np.mean(ds):+.2f} |")

@@ -47,7 +47,7 @@ const browser = await puppeteer.launch({
   args: [...(process.env.CHROME_FLAGS || "").split(" ").filter(Boolean), "--user-data-dir=" + path.join(HERE, "chrome-profile-translation"), "--window-size=1600,900"],
 });
 const FIVE = ["She buys a new car.", "She buys a red car.", "He is in the kitchen.", "I do not eat cheese.",
-  "The horse did not cross the road because it was too tired.", "The horse did not cross the road because it was too wide."];
+  "The horse did not cross the road because it was too tired.", "The horse did not cross the road because it was closed."];
 try {
   const page = await browser.newPage();
   await page.setViewport({ width: 1600, height: 900 });

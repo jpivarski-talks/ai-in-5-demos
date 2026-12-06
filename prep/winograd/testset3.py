@@ -5,6 +5,7 @@
 #  pass   "The {A} passed the {B} because it was {fast|slow}."      Jim's original (with "was", no contraction)
 #  flee   "The {A} ran away from the {B} because it was {afraid|dangerous}."
 #  cross  "The {A} did not cross the {B} because it was too {tired|wide}."   Google's 2017 pair, visible articles
+#  close  "The {A} did not cross the {B} because it was {too tired|closed}."  the same, with a cue that only fits the path
 #
 # Every noun takes "le" or "la" in French (no l', and the second noun is never after "de" + le = "du" in
 # the patterns used). "pass" and "flee" use each pair in both orders (A, B) and (B, A), so that word order
@@ -52,6 +53,8 @@ S = [
     ("pass", "The {A} passed the {B} because it was {w}.", ("fast", "slow"), PASS, True),
     ("flee", "The {A} ran away from the {B} because it was {w}.", ("afraid", "dangerous"), FLEE, True),
     ("cross", "The {A} did not cross the {B} because it was too {w}.", ("tired", "wide"), CROSS, False),
+    # "wide" can describe the animal too (it doesn't fit), so this is the pattern used in Demo 4.2: an animal can't be closed
+    ("close", "The {A} did not cross the {B} because it was {w}.", ("too tired", "closed"), CROSS, False),
 ]
 
 def items():
