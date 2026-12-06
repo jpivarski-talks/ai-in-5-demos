@@ -8,3 +8,6 @@ prep/webllm-test/chrome-profile/
 prep/webllm-test/results/
 prep/webllm-test/package-lock.json
 prep/webllm-test/chrome-profile-deck/
+HUGGING-FACE-KEY.txt
+prep/winograd/cache/
+prep/winograd/__pycache__/

@@ -1,0 +1,211 @@
+Helsinki-NLP/opus-mt-en-fr [opus-mt] beam 1 float32: load 3s, 98 sentences in 0.8s -> out/opus-mt-en-fr_testset_b1_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+Helsinki-NLP/opus-mt-en-fr [opus-mt] beam 5 float32: load 3s, 98 sentences in 1.4s -> out/opus-mt-en-fr_testset_b5_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+Helsinki-NLP/opus-mt-tc-big-en-fr [opus-mt] beam 1 float32: load 27s, 148 sentences in 1.2s -> out/opus-mt-tc-big-en-fr_testset3_b1_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+Helsinki-NLP/opus-mt-tc-big-en-fr [opus-mt] beam 5 float32: load 4s, 148 sentences in 2.8s -> out/opus-mt-tc-big-en-fr_testset3_b5_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+Helsinki-NLP/opus-mt-tc-big-en-fr [opus-mt] beam 1 float32: load 4s, 98 sentences in 0.9s -> out/opus-mt-tc-big-en-fr_testset_b1_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+Helsinki-NLP/opus-mt-tc-big-en-fr [opus-mt] beam 5 float32: load 4s, 98 sentences in 2.1s -> out/opus-mt-tc-big-en-fr_testset_b5_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+google-t5/t5-small [t5] beam 1 float32: load 9s, 148 sentences in 1.9s -> out/t5-small_testset3_b1_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est à la cuisine.
+   I do not eat cheese.  ->  Je ne consomme pas de fromage.
+google-t5/t5-small [t5] beam 5 float32: load 2s, 148 sentences in 2.4s -> out/t5-small_testset3_b5_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est à la cuisine.
+   I do not eat cheese.  ->  Je ne consomme pas de fromage.
+google-t5/t5-small [t5] beam 1 float32: load 2s, 98 sentences in 1.4s -> out/t5-small_testset_b1_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est à la cuisine.
+   I do not eat cheese.  ->  Je ne consomme pas de fromage.
+google-t5/t5-small [t5] beam 5 float32: load 2s, 98 sentences in 1.9s -> out/t5-small_testset_b5_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est à la cuisine.
+   I do not eat cheese.  ->  Je ne consomme pas de fromage.
+google-t5/t5-base [t5] beam 1 float32: load 17s, 148 sentences in 2.9s -> out/t5-base_testset3_b1_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est en cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+google-t5/t5-base [t5] beam 5 float32: load 2s, 148 sentences in 4.8s -> out/t5-base_testset3_b5_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+google-t5/t5-base [t5] beam 1 float32: load 2s, 98 sentences in 2.3s -> out/t5-base_testset_b1_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est en cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+google-t5/t5-base [t5] beam 5 float32: load 2s, 98 sentences in 3.6s -> out/t5-base_testset_b5_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+google-t5/t5-large [t5] beam 1 float32: load 32s, 180 sentences in 6.6s -> out/t5-large_testset3_b1_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+google-t5/t5-large [t5] beam 5 float32: load 2s, 180 sentences in 14.0s -> out/t5-large_testset3_b5_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+google-t5/t5-large [t5] beam 1 float32: load 2s, 98 sentences in 4.0s -> out/t5-large_testset_b1_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+google-t5/t5-large [t5] beam 5 float32: load 2s, 98 sentences in 10.3s -> out/t5-large_testset_b5_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+google/flan-t5-base [t5] beam 1 float32: load 27s, 180 sentences in 6.8s -> out/flan-t5-base_testset3_b1_float32.json
+   She buys a new car.  ->  Elle a acheté un véhicule neuf.
+   She buys a red car.  ->  Elle a acheté un véhicule rouge.
+   He is in the kitchen.  ->  Il est dans le cur.
+   I do not eat cheese.  ->  Je ne m'ai pas l'éche.
+google/flan-t5-base [t5] beam 5 float32: load 2s, 180 sentences in 7.2s -> out/flan-t5-base_testset3_b5_float32.json
+   She buys a new car.  ->  Elle a acheté une voiture nouvelle.
+   She buys a red car.  ->  Elle a acheté une voiture rouge.
+   He is in the kitchen.  ->  Il est en chef.
+   I do not eat cheese.  ->  Je ne tiens pas de cheese.
+google/flan-t5-base [t5] beam 1 float32: load 2s, 98 sentences in 3.5s -> out/flan-t5-base_testset_b1_float32.json
+   She buys a new car.  ->  Elle a acheté un véhicule neuf.
+   She buys a red car.  ->  Elle a acheté un véhicule rouge.
+   He is in the kitchen.  ->  Il est dans le cur.
+   I do not eat cheese.  ->  Je ne m'ai pas l'éche.
+google/flan-t5-base [t5] beam 5 float32: load 2s, 98 sentences in 4.8s -> out/flan-t5-base_testset_b5_float32.json
+   She buys a new car.  ->  Elle a acheté une voiture nouvelle.
+   She buys a red car.  ->  Elle a acheté une voiture rouge.
+   He is in the kitchen.  ->  Il est en chef.
+   I do not eat cheese.  ->  Je ne tiens pas de cheese.
+google/flan-t5-large [t5] beam 1 float32: load 48s, 180 sentences in 12.1s -> out/flan-t5-large_testset3_b1_float32.json
+   She buys a new car.  ->  Elle a acheter un nouveau voiture.
+   She buys a red car.  ->  Elle a acheté un voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne m'ai pas d'étouffée.
+google/flan-t5-large [t5] beam 5 float32: load 2s, 180 sentences in 18.3s -> out/flan-t5-large_testset3_b5_float32.json
+   She buys a new car.  ->  Elle a acheté un nouveau voiture.
+   She buys a red car.  ->  Elle a acheté une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne peux pas manger de chèvre.
+google/flan-t5-large [t5] beam 1 float32: load 2s, 98 sentences in 5.3s -> out/flan-t5-large_testset_b1_float32.json
+   She buys a new car.  ->  Elle a acheter un nouveau voiture.
+   She buys a red car.  ->  Elle a acheté un voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne m'ai pas d'étouffée.
+google/flan-t5-large [t5] beam 5 float32: load 2s, 98 sentences in 10.2s -> out/flan-t5-large_testset_b5_float32.json
+   She buys a new car.  ->  Elle a acheté un nouveau voiture.
+   She buys a red car.  ->  Elle a acheté une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne peux pas manger de chèvre.
+facebook/m2m100_418M [m2m] beam 1 float32: load 37s, 180 sentences in 2.9s -> out/m2m100_418M_testset3_b1_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+facebook/m2m100_418M [m2m] beam 5 float32: load 2s, 180 sentences in 7.4s -> out/m2m100_418M_testset3_b5_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+facebook/m2m100_418M [m2m] beam 1 float32: load 2s, 98 sentences in 1.7s -> out/m2m100_418M_testset_b1_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+facebook/m2m100_418M [m2m] beam 5 float32: load 2s, 98 sentences in 4.5s -> out/m2m100_418M_testset_b5_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+facebook/nllb-200-distilled-600M [nllb] beam 1 float32: load 43s, 180 sentences in 3.3s -> out/nllb-200-distilled-600M_testset3_b1_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+facebook/nllb-200-distilled-600M [nllb] beam 5 float32: load 3s, 180 sentences in 8.9s -> out/nllb-200-distilled-600M_testset3_b5_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+facebook/nllb-200-distilled-600M [nllb] beam 1 float32: load 3s, 98 sentences in 2.0s -> out/nllb-200-distilled-600M_testset_b1_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+facebook/nllb-200-distilled-600M [nllb] beam 5 float32: load 3s, 98 sentences in 5.6s -> out/nllb-200-distilled-600M_testset_b5_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+facebook/nllb-200-distilled-1.3B [nllb] beam 1 float32: load 40s, 180 sentences in 6.6s -> out/nllb-200-distilled-1.3B_testset3_b1_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+facebook/nllb-200-distilled-1.3B [nllb] beam 5 float32: load 4s, 180 sentences in 16.3s -> out/nllb-200-distilled-1.3B_testset3_b5_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+facebook/nllb-200-distilled-1.3B [nllb] beam 1 float32: load 4s, 98 sentences in 3.6s -> out/nllb-200-distilled-1.3B_testset_b1_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+facebook/nllb-200-distilled-1.3B [nllb] beam 5 float32: load 4s, 98 sentences in 9.8s -> out/nllb-200-distilled-1.3B_testset_b5_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [01:28<02:56, 88.09s/it]Fetching 3 files:  67%|██████▋   | 2/3 [01:43<00:45, 45.31s/it]Fetching 3 files: 100%|██████████| 3/3 [01:44<00:00, 24.90s/it]Fetching 3 files: 100%|██████████| 3/3 [01:44<00:00, 34.69s/it]
+facebook/nllb-200-3.3B [nllb] beam 1 float16: load 112s, 180 sentences in 6.6s -> out/nllb-200-3.3B_testset3_b1_float16.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+facebook/nllb-200-3.3B [nllb] beam 5 float16: load 7s, 180 sentences in 14.4s -> out/nllb-200-3.3B_testset3_b5_float16.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+facebook/nllb-200-3.3B [nllb] beam 1 float16: load 6s, 98 sentences in 4.0s -> out/nllb-200-3.3B_testset_b1_float16.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+facebook/nllb-200-3.3B [nllb] beam 5 float16: load 7s, 98 sentences in 10.0s -> out/nllb-200-3.3B_testset_b5_float16.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
