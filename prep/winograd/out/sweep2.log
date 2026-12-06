@@ -1,0 +1,21 @@
+google-t5/t5-small [t5] beam 1 float32: load 3s, 180 sentences in 3.1s -> out/t5-small_testset3_b1_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est à la cuisine.
+   I do not eat cheese.  ->  Je ne consomme pas de fromage.
+google-t5/t5-small [t5] beam 5 float32: load 2s, 180 sentences in 3.8s -> out/t5-small_testset3_b5_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est à la cuisine.
+   I do not eat cheese.  ->  Je ne consomme pas de fromage.
+google-t5/t5-base [t5] beam 1 float32: load 3s, 180 sentences in 4.9s -> out/t5-base_testset3_b1_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est en cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+google-t5/t5-base [t5] beam 5 float32: load 2s, 180 sentences in 6.4s -> out/t5-base_testset3_b5_float32.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+SWEEP DONE

@@ -209,3 +209,65 @@ facebook/nllb-200-3.3B [nllb] beam 5 float16: load 7s, 98 sentences in 10.0s -> 
    She buys a red car.  ->  Elle achète une voiture rouge.
    He is in the kitchen.  ->  Il est dans la cuisine.
    I do not eat cheese.  ->  Je ne mange pas de fromage.
+google/madlad400-3b-mt [madlad] beam 1 bfloat16: load 258s, 180 sentences in 8.9s -> out/madlad400-3b-mt_testset3_b1_bfloat16.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+google/madlad400-3b-mt [madlad] beam 5 bfloat16: load 7s, 180 sentences in 16.6s -> out/madlad400-3b-mt_testset3_b5_bfloat16.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+google/madlad400-3b-mt [madlad] beam 1 bfloat16: load 7s, 98 sentences in 5.7s -> out/madlad400-3b-mt_testset_b1_bfloat16.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+google/madlad400-3b-mt [madlad] beam 5 bfloat16: load 7s, 98 sentences in 10.4s -> out/madlad400-3b-mt_testset_b5_bfloat16.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+unsloth/Llama-3.2-1B [causal] beam 1 bfloat16: load 24s, 180 sentences in 15.8s -> out/Llama-3.2-1B_testset3_b1_bfloat16.json
+   She buys a new car.  ->  Elle achète un nouveau véhicule.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas du fromage.
+unsloth/Llama-3.2-1B [causal] beam 5 bfloat16: load 2s, 180 sentences in 38.0s -> out/Llama-3.2-1B_testset3_b5_bfloat16.json
+   She buys a new car.  ->  Elle a acheté un nouveau véhicule.
+   She buys a red car.  ->  Elle a acheté un véhicule rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas du fromage.
+unsloth/Llama-3.2-1B [causal] beam 1 bfloat16: load 2s, 98 sentences in 9.1s -> out/Llama-3.2-1B_testset_b1_bfloat16.json
+   She buys a new car.  ->  Elle achète un nouveau véhicule.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans le coin.
+   I do not eat cheese.  ->  Je ne mange pas du fromage.
+unsloth/Llama-3.2-1B [causal] beam 5 bfloat16: load 2s, 98 sentences in 21.7s -> out/Llama-3.2-1B_testset_b5_bfloat16.json
+   She buys a new car.  ->  Elle a acheté un nouveau véhicule.
+   She buys a red car.  ->  Elle achète un véhicule rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas du fromage.
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [00:47<00:47, 47.97s/it]Fetching 2 files: 100%|██████████| 2/2 [00:50<00:00, 21.49s/it]Fetching 2 files: 100%|██████████| 2/2 [00:50<00:00, 25.46s/it]
+unsloth/Llama-3.2-3B [causal] beam 1 bfloat16: load 56s, 180 sentences in 37.1s -> out/Llama-3.2-3B_testset3_b1_bfloat16.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+unsloth/Llama-3.2-3B [causal] beam 5 bfloat16: load 3s, 180 sentences in 104.9s -> out/Llama-3.2-3B_testset3_b5_bfloat16.json
+   She buys a new car.  ->  Elle achète un nouveau véhicule.
+   She buys a red car.  ->  Elle achète un véhicule rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+unsloth/Llama-3.2-3B [causal] beam 1 bfloat16: load 4s, 98 sentences in 21.8s -> out/Llama-3.2-3B_testset_b1_bfloat16.json
+   She buys a new car.  ->  Elle achète une nouvelle voiture.
+   She buys a red car.  ->  Elle achète une voiture rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+unsloth/Llama-3.2-3B [causal] beam 5 bfloat16: load 3s, 98 sentences in 59.0s -> out/Llama-3.2-3B_testset_b5_bfloat16.json
+   She buys a new car.  ->  Elle achète un nouveau véhicule.
+   She buys a red car.  ->  Elle achète un véhicule rouge.
+   He is in the kitchen.  ->  Il est dans la cuisine.
+   I do not eat cheese.  ->  Je ne mange pas de fromage.
+SWEEP DONE

@@ -81,3 +81,7 @@ REFERENCES AND DATA SOURCES
 The few-shot demo runs Llama-3.2-3B base in the browser with [WebLLM](https://github.com/mlc-ai/web-llm) (Apache 2.0), from [jpivarski/Llama-3.2-3B-base-q4f16_1-MLC](https://huggingface.co/jpivarski/Llama-3.2-3B-base-q4f16_1-MLC) (or [its 32-bit version](https://huggingface.co/jpivarski/Llama-3.2-3B-base-q4f32_1-MLC) on GPUs without 16-bit WebGPU).
 
 **Built with Llama.** Llama 3.2 is licensed under the Llama 3.2 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.
+
+## Credits for the translation demo
+
+Since the recording, the translation demo runs [OPUS-MT tc-big en-fr](https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-en-fr) (J. Tiedemann & S. Thottingal, "OPUS-MT — Building open translation services for the World," EAMT 2020; licensed CC-BY 4.0), converted to ONNX at [jpivarski/opus-mt-tc-big-en-fr-attention-onnx](https://huggingface.co/jpivarski/opus-mt-tc-big-en-fr-attention-onnx), in the browser with [ONNX Runtime Web](https://github.com/microsoft/onnxruntime) (MIT).

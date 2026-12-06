@@ -11,3 +11,4 @@ prep/webllm-test/chrome-profile-deck/
 HUGGING-FACE-KEY.txt
 prep/winograd/cache/
 prep/winograd/__pycache__/
+prep/webllm-test/chrome-profile-translation/
