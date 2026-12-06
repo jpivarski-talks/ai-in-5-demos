@@ -10,7 +10,8 @@
 <div id="stage"></div>
 <script src="../common/stage.js"></script>
 <script src="../common/plots.js"></script>
-<script src="seq2seq.js"></script>
+<script src="../lib/onnxruntime-web/ort.wasm.min.js"></script>
+<script src="transformer-mt.js"></script>
 <script>
 "use strict";
 const C = Stage.COLORS;
@@ -28,10 +29,12 @@ const panel = new Stage.Panel({ x: 20, y: 160, w: 1560, h: 695 });   // ends abo
 
 let tr = null, res = null, shown = 0;
 
-function translate() {
-  res = tr.translate(input.value);
-  out.textContent = Seq2Seq.detokenizeFr(res.tgtCased);
+async function translate() {
+  const r = await tr.translate(input.value);
+  res = r;
+  out.textContent = res.text;
   shown = 0;
+  return res;
 }
 
 // Matplotlib's "hot" colormap: black -> red -> yellow -> white
@@ -94,14 +97,20 @@ function draw(dt) {
 }
 
 input.addEventListener("keydown", (e) => { if (e.key === "Enter" && tr) translate(); });
-Seq2Seq.Translator.load("model/").then((t) => { tr = t; out.textContent = ""; input.focus(); });
+// in the talk, index.html has already loaded the model (common/translator-host.js); on its own, load it here
+// (?model=URL/ loads the model files from somewhere else, for testing)
+const host = window.parent !== window && window.parent.TranslatorHost;
+const loading = (f) => { out.textContent = `loading the model… ${Math.floor(100 * f)}%`; };
+const ready = host ? (host.onStatus((s) => { if (s.startsWith("loading")) out.textContent = "loading the model… " + s.slice(8); }), host.ready)
+  : TransformerMT.Translator.load(new URLSearchParams(location.search).get("model"), loading);
+ready.then((t) => { tr = t; out.textContent = ""; input.focus(); }, (e) => { out.textContent = "can't load the model: " + (e && e.message || e); });
 Stage.loop(draw);
 Stage.cite([
-  ["D. Bahdanau, K. Cho, Y. Bengio, <i>Neural Machine Translation by Jointly Learning to Align and Translate</i> (2014).", "https://doi.org/10.48550/arXiv.1409.0473"],
-  ["Training sentences: Tatoeba.org, CC-BY 2.0 FR.", "https://tatoeba.org"],
+  ["Model: OPUS-MT tc-big en→fr, J. Tiedemann & S. Thottingal (2020), CC-BY 4.0.", "https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-en-fr"],
+  ["A. Vaswani et al., <i>Attention Is All You Need</i> (2017).", "https://doi.org/10.48550/arXiv.1706.03762"],
 ], { x: 20, w: 1560, bottom: 884 }, { inline: true });
 Stage.nav("1-embedding.html", "../demo5-few-shot/1-complete.html");
-window.demo = { get tr() { return tr; }, go: (s) => { input.value = s; translate(); }, get res() { return res; } };
+window.demo = { get tr() { return tr; }, go: (s) => { input.value = s; return translate(); }, get res() { return res; } };
 </script>
 </body>
 </html>
