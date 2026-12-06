@@ -46,7 +46,7 @@ def main():
             if len(t) == 2: swn += 1; sw += t["A"] and not t["B"]
         print(f"L ({schema}, {split}): pronoun row, referent >= 0.3 and >= 2x the other noun: {ok}/{n}; brighter noun switches between twins: {sw}/{swn}")
     # R
-    ex = ["She buys a new car.", "She buys a red car.", "He is in the kitchen.", "I do not eat cheese."]
+    ex = ["She buys a young horse.", "She buys a fast horse.", "He is in the kitchen.", "I do not eat cheese."]
     for k, s in enumerate(ex):
         r = res[s]; en, fr, M = [w.lower() for w in r["en"]], [w.lower() for w in r["fr"]], np.array(r["att"])
         msg = []

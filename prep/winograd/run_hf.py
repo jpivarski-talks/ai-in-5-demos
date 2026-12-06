@@ -12,7 +12,7 @@ import argparse, importlib, json, os, sys, time
 import torch
 from transformers import AutoModelForCausalLM, AutoModelForSeq2SeqLM, AutoTokenizer
 
-REGRESSION = ["She buys a new car.", "She buys a red car.", "He is in the kitchen.", "I do not eat cheese."]
+REGRESSION = ["She buys a young horse.", "She buys a fast horse.", "He is in the kitchen.", "I do not eat cheese."]
 
 FEW_SHOT = """English: The children are playing in the garden.
 French: Les enfants jouent dans le jardin.

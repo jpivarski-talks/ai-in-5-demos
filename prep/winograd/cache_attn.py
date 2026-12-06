@@ -11,12 +11,13 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import attn_lib as L
 import testset3
 
-REGRESSION = ["She buys a new car.", "She buys a red car.", "He is in the kitchen.", "I do not eat cheese."]
+REGRESSION = ["She buys a young horse.", "She buys a fast horse.", "He is in the kitchen.", "I do not eat cheese."]
 EXTRA = ["My older sister bought a beautiful blue car yesterday.", "The white car is new.", "He has a red bicycle and a black car.",
          "The old man reads a book.", "The house was not very big.", "I like the kitchen.", "The girl is reading a long letter.",
          "We do not have a dog.", "He has a green bicycle.", "She wants a black dog.", "We see a white house.", "They eat a red apple.",
          "He does not drink milk.", "She is in the garden.", "The small boy has a new ball.", "My father drives a grey truck.",
-         "They do not want the soup.", "The cat sleeps on a soft bed.", "I see a beautiful bird.", "She opens the blue door."]
+         "They do not want the soup.", "The cat sleeps on a soft bed.", "I see a beautiful bird.", "She opens the blue door.",
+         "She buys a new car.", "She buys a red car."]   # the earlier examples 1 and 2
 
 
 def main():

@@ -24,8 +24,9 @@ N = testset3.N
 
 # Demo 4.2's regression sentences: French word -> its English counterpart (criterion R)
 REG = {
-    "reg|0": {"elle": "she", "achète": "buys", "une": "a", "nouvelle": "new", "voiture": "car"},
-    "reg|1": {"elle": "she", "achète": "buys", "une": "a", "voiture": "car", "rouge": "red"},
+    # examples 1 and 2 (until Dec 2026: "She buys a new car." / "She buys a red car.", now in cache_attn.EXTRA)
+    "reg|0": {"elle": "she", "achète": "buys", "un": "a", "jeune": "young", "cheval": "horse"},
+    "reg|1": {"elle": "she", "achète": "buys", "un": "a", "cheval": "horse", "rapide": "fast"},
 }
 
 
